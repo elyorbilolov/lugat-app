@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lugat-cache-v66';
+const CACHE_NAME = 'lugat-cache-v67';
 const ASSETS = [
   './',
   './index.html',
@@ -8,6 +8,7 @@ const ASSETS = [
   './iregular.json',
   './pre-intermediate-words.json',
   './intermediate-words.json',
+  './upper-intermediate-words.json',
   './lesson.json'
 ];
 

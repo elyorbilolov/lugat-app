@@ -865,6 +865,10 @@
                 <p id="categoryCount">0 words available</p>
             </header>
 
+            <div id="exampleHintBar" class="example-hint-bar" style="display: none;">
+                💡 So'z ustiga bosing (yoki 📖 / 2 marta bosing) — gap ichida ishlatilishi va tarjimasini ko'rasiz
+            </div>
+
             <div class="word-table-container">
                 <table class="word-table">
                     <thead>
@@ -1291,6 +1295,53 @@
                 </div>
                 <div id="favoritesListContainer" class="favorites-list-container" style="max-height: 400px; overflow-y: auto; margin-top: 15px;">
                     <!-- Injected favorited words -->
+                </div>
+            </div>
+        </div>
+
+        <!-- 📖 So'z Tafsiloti va Namuna Gap (Word Detail & Example) Modal -->
+        <div id="wordDetailModal" class="modal-overlay" style="display: none;" onclick="if(event.target === this) closeWordModal()">
+            <div class="modal-card word-detail-card">
+                <div class="modal-header wd-modal-top">
+                    <div class="wd-top-meta">
+                        <span id="wdPosBadge" class="pos-badge-lg" style="display: none;"></span>
+                        <span id="wdCounter" class="wd-counter">1 / 1</span>
+                    </div>
+                    <button class="quiz-close-btn" onclick="closeWordModal()" title="Yopish">✕</button>
+                </div>
+
+                <div class="wd-main-word-box">
+                    <div class="wd-eng-row">
+                        <h2 id="wdEng" class="wd-eng-title">Word</h2>
+                        <div class="wd-eng-actions">
+                            <button class="wd-icon-btn" onclick="speakCurrentModalWord()" title="So'zni eshitish">🔊</button>
+                            <button class="wd-icon-btn" id="wdFavBtn" onclick="toggleCurrentModalFav()" title="Tanlanganlarga qo'shish">⭐</button>
+                        </div>
+                    </div>
+                    <div id="wdTrans" class="wd-transcription">/wɜːd/</div>
+                    <div id="wdUzb" class="wd-uzb-translation">So'z tarjimasi</div>
+                </div>
+
+                <div id="wdExampleSection" class="wd-example-box" style="display: none;">
+                    <div class="wd-example-header">
+                        <span class="wd-example-label">📝 Gap ichida ishlatilishi</span>
+                        <button class="wd-speak-sentence-btn" onclick="speakCurrentModalExample()" title="Gapni eshitish">
+                            🔊 Gapni eshitish
+                        </button>
+                    </div>
+                    <p id="wdExampleEng" class="wd-example-eng"></p>
+                    <div class="wd-example-divider"></div>
+                    <div class="wd-example-uzb-label">🇺🇿 O'zbekcha tarjimasi</div>
+                    <p id="wdExampleUzb" class="wd-example-uzb"></p>
+                </div>
+
+                <div id="wdNoExampleSection" class="wd-no-example" style="display: none;">
+                    Bu bo'limdagi so'z uchun namuna gap hali qo'shilmagan.
+                </div>
+
+                <div class="wd-nav-footer">
+                    <button class="wd-nav-btn" id="wdPrevBtn" onclick="prevWordModal()">⬅️ Oldingi</button>
+                    <button class="wd-nav-btn wd-nav-primary" id="wdNextBtn" onclick="nextWordModal()">Keyingi ➡️</button>
                 </div>
             </div>
         </div>
