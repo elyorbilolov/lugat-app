@@ -178,5 +178,555 @@
     "Pos": "phrase",
     "Example": "Dress neatly if you want to make a good impression.",
     "ExampleUzb": "Agar yaxshi taassurot qoldirmoqchi bo'lsangiz, ozoda kiyining."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Pineapple leaf",
+    "Uzb": "Ananas bargi",
+    "Transcription": "'paɪnˌæpəl lif",
+    "Pos": "noun",
+    "Example": "The local people taught her how to fish with pineapple leaves.",
+    "ExampleUzb": "Mahalliy aholi unga ananas barglari bilan baliq ovlashni o'rgatdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Tense",
+    "Uzb": "Asabi tarang",
+    "Transcription": "tɛns",
+    "Pos": "adj",
+    "Example": "Akhmad was very tense as he could not meet the deadline.",
+    "ExampleUzb": "Belgilangan muddatga ulgura olmayotganligi bois, Ahmadning asabi tarang edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Bitter",
+    "Uzb": "Achchiq",
+    "Transcription": "'bɪtər",
+    "Pos": "adj",
+    "Example": "Rose felt bitter from his friend's strange attitude.",
+    "ExampleUzb": "Roza do'stining g'alati munosabatidan achchiqlandi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Rough it",
+    "Uzb": "Bardoshli bo'lmoq",
+    "Transcription": "rəf ɪt",
+    "Pos": "phrase",
+    "Example": "I'm not very good at roughing it. I like life's little luxuries!",
+    "ExampleUzb": "Hayot qiyinchiliklariga bardoshli bo'lish qo'limdan kelmaydi. Menga hayotning kichik hashamatlari yoqadi!"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Miserable",
+    "Uzb": "Baxtsiz (Qayg'uli)",
+    "Transcription": "'mɪzərəbəl",
+    "Pos": "adj",
+    "Example": "Henry Brown felt miserable while he was travelling in the box.",
+    "ExampleUzb": "Genri Braun qutida sayohat qilganda o'zini baxtsiz his qildi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Swamp",
+    "Uzb": "Botqoq",
+    "Transcription": "swɑmp",
+    "Pos": "noun",
+    "Example": "Anna crossed muddy swamps to find the plants she wanted.",
+    "ExampleUzb": "Anna zarur o'simliklarni topish maqsadida loyli botqoqlarni kesib o'tdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Puzzled",
+    "Uzb": "Boshi qotgan",
+    "Transcription": "'pʌzʌld",
+    "Pos": "adj",
+    "Example": "The luggage handlers would have been puzzled if they had heard a noise coming from the box.",
+    "ExampleUzb": "Quti ichidan shovqin kelganida, hammollarning boshi qotgan bo'lardi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Carpenter",
+    "Uzb": "Duradgor",
+    "Transcription": "'kɑrpəntər",
+    "Pos": "noun",
+    "Example": "Henry Brown asked a friend, who was a carpenter, to build him a box.",
+    "ExampleUzb": "Genri Braun duradgor do'stidan bir quti yasab berishni so'radi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Encounter",
+    "Uzb": "Duch kelish",
+    "Transcription": "ɛn'kaʊntər",
+    "Pos": "noun",
+    "Example": "Mary Kingsley had encounters with all kinds of animals on her travels.",
+    "ExampleUzb": "Meri Kingsli sayohatlarida barcha turdagi hayvonlarga duch keldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Paddle",
+    "Uzb": "Eshkak",
+    "Transcription": "'pædəl",
+    "Pos": "noun",
+    "Example": "The crocodile tried to climb into her canoe, so she hit it on the head with a paddle.",
+    "ExampleUzb": "Timsoh qayiqqa tirmashib chiqishga urindi, shu bois ayol eshkak bilan hayvonning boshiga zarba berdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Ignore",
+    "Uzb": "E'tibor bermaslik",
+    "Transcription": "ɪg'noʊr",
+    "Pos": "verb",
+    "Example": "Her father's medical friends had warned her about tropical diseases, but she ignored them.",
+    "ExampleUzb": "Otasining shifokor do'stlari uni tropik kasalliklar haqida ogohlantirgan edi, lekin ayol ularga e'tibor bermadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Gorilla",
+    "Uzb": "Gorilla",
+    "Transcription": "gə'rɪlə",
+    "Pos": "noun",
+    "Example": "John was one of the first Europeans to see a gorilla with her own eyes.",
+    "ExampleUzb": "Jo'n gorillani o'z ko'zi bilan ko'rgan ilk yevropaliklardan biri edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Accompany",
+    "Uzb": "Hamroh bo'lmoq",
+    "Transcription": "ə'kəmpəni",
+    "Pos": "verb",
+    "Example": "There was no question that Diana could accompany her father on his travels.",
+    "ExampleUzb": "Diana otasiga sayohatlarida hamroh bo'lishi mumkinligiga shubha yo'q edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Stunning",
+    "Uzb": "Hayratlanarli",
+    "Transcription": "'stəniŋ",
+    "Pos": "adj",
+    "Example": "The views from Machu Picchu are absolutely stunning.",
+    "ExampleUzb": "Machu-Pikchuning manzaralari mutlaqo hayratlanarli."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Courage",
+    "Uzb": "Jasorat",
+    "Transcription": "'kɜrɪdʒ",
+    "Pos": "noun",
+    "Example": "Because of the extraordinary courage he had shown, his story became famous.",
+    "ExampleUzb": "Ko'rsatgan g'ayrioddiy jasorati tufayli uning hikoyasi mashhur bo'ldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Feat",
+    "Uzb": "Jasorat",
+    "Transcription": "fit",
+    "Pos": "noun",
+    "Example": "In honour of this creative but dangerous feat, he became known as Henry 'Box' Brown.",
+    "ExampleUzb": "Ushbu ijodiy, ammo xavfli jasorat sharafiga u Genri \"Boks\" Braun nomi bilan tanildi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Responsibility",
+    "Uzb": "Javobgarlik",
+    "Transcription": "rɪˌspɑnsə'bɪlɪti",
+    "Pos": "noun",
+    "Example": "I feel that the airline should take responsibility for this incident.",
+    "ExampleUzb": "Men aviakompaniya ushbu hodisa uchun javobgarlikni o'z zimmasiga olishi kerak deb o'ylayman."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Physical",
+    "Uzb": "Jismoniy",
+    "Transcription": "'fɪzɪkəl",
+    "Pos": "adj",
+    "Example": "Henry Brown didn't suffer physical abuse.",
+    "ExampleUzb": "Genri Braun jismoniy zo'ravonlikka duch kelmadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Package",
+    "Uzb": "Jo'natma",
+    "Transcription": "'pækɪdʒ",
+    "Pos": "noun",
+    "Example": "People in Pennsylvania were waiting anxiously for the arrival of the package from Virginia.",
+    "ExampleUzb": "Pensilvaniya aholisi Virjiniyadan paket kelishini intiqlik bilan kutishgan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Canoe",
+    "Uzb": "Kanoe",
+    "Transcription": "kə'nu",
+    "Pos": "noun",
+    "Example": "Mary was paddling up rivers in a canoe.",
+    "ExampleUzb": "Meri kanoeda daryolardan suzib o'tardi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Muddy",
+    "Uzb": "Loy",
+    "Transcription": "'mədi",
+    "Pos": "adj",
+    "Example": "Her boots were muddy because she went for a walk in the woods after it had rained.",
+    "ExampleUzb": "Yomg'irdan keyin o'rmonda sayrga chiqqani uchun etiklari loy edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Destination",
+    "Uzb": "Manzil",
+    "Transcription": "ˌdɛstə'neɪʃən",
+    "Pos": "noun",
+    "Example": "Why had Henry Brown chosen Pennsylvania as his destination?",
+    "ExampleUzb": "Nega Genri Braun Pensilvaniyani o'zi uchun manzil qilib tanladi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Out of season",
+    "Uzb": "Mavsumdan tashqari",
+    "Transcription": "aʊt ʌv 'sizən",
+    "Pos": "phrase",
+    "Example": "It gets touristy in the summer, so it's probably best to go out of season.",
+    "ExampleUzb": "Yozda bu yer sayyohlar bilan gavjum bo'lgani bois mavsumdan tashqari vaqtda kelgan afzalroq."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Legacy",
+    "Uzb": "Meros",
+    "Transcription": "'lɛgəsi",
+    "Pos": "noun",
+    "Example": "Younger generation always have a lot of rich legacy from their ancestors.",
+    "ExampleUzb": "Yosh avlod har doim ota-bobolaridan qolgan juda ko'p boy merosga ega."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Trek",
+    "Uzb": "Piyoda sayohat",
+    "Transcription": "trɛk",
+    "Pos": "noun",
+    "Example": "David went on a solo jungle trek through Papua New Guinea.",
+    "ExampleUzb": "Devid Papua-Yangi Gvineya bo'ylab yakkaxon o'rmon sayohatiga chiqdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Terrified",
+    "Uzb": "Qattiq qo'rqqan",
+    "Transcription": "'tɛrʌˌfaɪd",
+    "Pos": "adj",
+    "Example": "The people waiting for Henry Brown were terrified that he would not arrive safely.",
+    "ExampleUzb": "Genri Braunni kutayotgan odamlar uning eson-omon yetib bormasligidan qattiq qo'rqishdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Determination",
+    "Uzb": "Qat'iyat",
+    "Transcription": "dɪˌtɜrmə'neɪʃən",
+    "Pos": "noun",
+    "Example": "Henry Brown had shown great determination on his way to freedom.",
+    "ExampleUzb": "Genri Braun ozodlik yo'lida katta qat'iyat ko'rsatdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Determined",
+    "Uzb": "Qat'iyatli",
+    "Transcription": "dɪ'tɜrmɪnd",
+    "Pos": "adj",
+    "Example": "This terrible loss made Andrey determined to escape slavery.",
+    "ExampleUzb": "Ushbu og'ir judolik Andreyni qullikdan qochishdek qat'iyatli qaror qabul qilishga undadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Leopard",
+    "Uzb": "Qoplon",
+    "Transcription": "'lɛpərd",
+    "Pos": "noun",
+    "Example": "David rescued a leopard that had got caught in a trap.",
+    "ExampleUzb": "Devid tuzoqqa tushib qolgan qoplonni qutqardi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Slavery",
+    "Uzb": "Qullik",
+    "Transcription": "'sleɪvəri",
+    "Pos": "noun",
+    "Example": "Henry Brown escaped from slavery by shipping himself as freight to Pennsylvania.",
+    "ExampleUzb": "Genri Braun o'zini Pensilvaniyaga yuk sifatida jo'natib qullikdan qochib ketdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Adventurous",
+    "Uzb": "Sarguzashtli (Yangilikka intiluvchan)",
+    "Transcription": "æd'vɛnʧərəs",
+    "Pos": "adj",
+    "Example": "You need to be more adventurous. Step out of your comfort zone.",
+    "ExampleUzb": "Siz ko'proq yangilikka intiluvchan bo'lishingiz kerak. Yengil hayot tarzidan chiqing."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Touristy",
+    "Uzb": "Sayyohlar bilan gavjum",
+    "Transcription": "'tʊrɪsti",
+    "Pos": "adj",
+    "Example": "I imagine it gets quite touristy in the summer.",
+    "ExampleUzb": "Tasavvurimcha, yozda u yer sayyohlar bilan juda gavjum bo'ladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Reptile",
+    "Uzb": "Sudralib yuruvchilar",
+    "Transcription": "'rɛptɪl",
+    "Pos": "noun",
+    "Example": "Maria set off alone along the river in search of fish and reptiles.",
+    "ExampleUzb": "Mariya baliq va sudralib yuruvchilarni qidirish uchun daryo bo'ylab yolg'iz o'zi yo'lga chiqdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Explorer",
+    "Uzb": "Tadqiqotchi",
+    "Transcription": "ɪk'sploʊrər",
+    "Pos": "noun",
+    "Example": "Mary Kingsley was the first explorer to show proper respect to the African people.",
+    "ExampleUzb": "Meri Kingsli Afrika xalqiga munosib hurmat ko'rsatgan birinchi tadqiqotchi edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Tap",
+    "Uzb": "Taqillatmoq",
+    "Transcription": "tæp",
+    "Pos": "verb",
+    "Example": "I went up and tapped on the window.",
+    "ExampleUzb": "Men yuqoriga ko'tarildim va derazani taqillatdim."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Anxious",
+    "Uzb": "Tashvishga tushgan",
+    "Transcription": "'æŋkʃəs",
+    "Pos": "adj",
+    "Example": "Parents are naturally anxious for their children.",
+    "ExampleUzb": "Ota-onalar farzandlari uchun tabiiyki tashvishlanadilar."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Spiky",
+    "Uzb": "Tikanli",
+    "Transcription": "'spaɪki",
+    "Pos": "adj",
+    "Example": "Kate once fell into a hole and landed on a spiky branch.",
+    "ExampleUzb": "Bir kuni Keyt chuqurga tushib ketib, tikanli shox ustiga yiqildi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Crocodile",
+    "Uzb": "Timsoh",
+    "Transcription": "'krɑkəˌdaɪl",
+    "Pos": "noun",
+    "Example": "Anna once had an encounter with a crocodile.",
+    "ExampleUzb": "Anna bir kuni timsohga duch keldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Mission",
+    "Uzb": "Topshiriq",
+    "Transcription": "'mɪʃən",
+    "Pos": "noun",
+    "Example": "She had two missions to complete while she was touring the continent.",
+    "ExampleUzb": "Qit'a bo'ylab sayohati davomida u bajarishi kerak bo'lgan ikkita topshiriq bor edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Petrified",
+    "Uzb": "Tosh qotgan",
+    "Transcription": "'pɛtrʌˌfaɪd",
+    "Pos": "adj",
+    "Example": "I bet you were petrified!",
+    "ExampleUzb": "Ishonchim komilki, siz tosh qotdingiz!"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Tornado",
+    "Uzb": "To'fon",
+    "Transcription": "tɔr'neɪdoʊ",
+    "Pos": "noun",
+    "Example": "Anna had to deal with extreme heat and tornadoes.",
+    "ExampleUzb": "Anna keskin issiqlik va tornadolarga duch keldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Trend",
+    "Uzb": "Urf",
+    "Transcription": "trɛnd",
+    "Pos": "noun",
+    "Example": "The local people did not support this new trend, which was against their culture.",
+    "ExampleUzb": "Mahalliy xalq o'z madaniyatiga zid bo'lgan bu yangi urfni qo'llab-quvvatlamadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Household chores",
+    "Uzb": "Uy yumushlar",
+    "Transcription": "'haʊsˌhoʊld ʧoʊr",
+    "Pos": "noun",
+    "Example": "Kate much preferred paddling up rivers to household chores.",
+    "ExampleUzb": "Keyt uy yumushlaridan ko'ra daryo bo'ylab sayr qilishni afzal ko'rardi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Delighted",
+    "Uzb": "Xursand",
+    "Transcription": "dɪ'laɪtɪd",
+    "Pos": "adj",
+    "Example": "Henry Brown was delighted when he reached Philadelphia safely in his box.",
+    "ExampleUzb": "Genri Braun o'z qutisida eson-omon Filadelfiyaga yetib borgach, xursand bo'ldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Habitat",
+    "Uzb": "Yashash joyi",
+    "Transcription": "'hæbɪˌtæt",
+    "Pos": "noun",
+    "Example": "I'd like to see the penguins in their natural habitat.",
+    "ExampleUzb": "Men pingvinlarni tabiiy yashash joylarida ko'rishni xohlayman."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Step out of your comfort zone",
+    "Uzb": "Yengil hayot tarzidan chiqmoq",
+    "Transcription": "stɛp aʊt ʌv jɔr 'kəmfərt zoʊn",
+    "Pos": "phrase",
+    "Example": "Do you ever step out of your comfort zone?",
+    "ExampleUzb": "Siz qachondir yengil hayot tarzingizdan chiqib turasizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Relieved",
+    "Uzb": "Yengil tortgan",
+    "Transcription": "ri'livd",
+    "Pos": "adj",
+    "Example": "He was relieved because he had found his passport.",
+    "ExampleUzb": "Pasportini topib olgani uchun yengil tortdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Assistance",
+    "Uzb": "Yordam",
+    "Transcription": "ə'sɪstəns",
+    "Pos": "noun",
+    "Example": "The company provides advice and assistance in finding work.",
+    "ExampleUzb": "Kompaniya ish topishda maslahat va yordam beradi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Set off",
+    "Uzb": "Yo'lga chiqmoq",
+    "Transcription": "sɛt ɔf",
+    "Pos": "phrase",
+    "Example": "She set off alone on her journey.",
+    "ExampleUzb": "U yolg'iz o'zi yo'lga chiqdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Disorientated",
+    "Uzb": "Yo'lini yo'qotgan",
+    "Transcription": "dɪs'ɔːriənteɪtɪd",
+    "Pos": "adj",
+    "Example": "When Henry Brown first climbed out of his box, he felt disorientated.",
+    "ExampleUzb": "Genri Braun birinchi marta qutisidan chiqqanida, o'zini yo'nalishini yo'qotdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Traffic jam",
+    "Uzb": "Yo'l harakati tirbandligi",
+    "Transcription": "'træfɪk dʒæm",
+    "Pos": "noun",
+    "Example": "After about half an hour, we got stuck in a traffic jam.",
+    "ExampleUzb": "Taxminan yarim soatdan keyin biz tirbandlikda qoldik."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Botanist",
+    "Uzb": "O'simlikshunos",
+    "Transcription": "'bɑtənɪst",
+    "Pos": "noun",
+    "Example": "The botanists have discovered some very unusual plants in this rainforest.",
+    "ExampleUzb": "O'simlikshunoslar ushbu tropik o'rmonda bir necha juda g'aroyib o'simlik turlarini aniqladilar."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Furious",
+    "Uzb": "G'azablangan",
+    "Transcription": "'fjʊriəs",
+    "Pos": "adj",
+    "Example": "Henry Brown must have been furious when his wife and children were sold.",
+    "ExampleUzb": "Genri Braun xotini va bolalari sotilganda g'azablangan bo'lsa kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Appeal",
+    "Uzb": "Shikoyat qilish (Yoqmoq)",
+    "Transcription": "ə'pil",
+    "Pos": "verb",
+    "Example": "The cold weather doesn't appeal to me.",
+    "ExampleUzb": "Sovuq havo menga yoqmaydi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Soak up",
+    "Uzb": "Shimib olmoq (Bahra olmoq)",
+    "Transcription": "səʊk ʌp",
+    "Pos": "phrase",
+    "Example": "It would be great just to wander around the old streets and soak up the atmosphere.",
+    "ExampleUzb": "Ko'hna ko'chalarni kezib, bu yerning muhitidan bahra olish naqadar ajoyib."
   }
 ]
