@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lugat-cache-v68';
+const CACHE_NAME = 'lugat-cache-v69';
 const ASSETS = [
   './',
   './index.html',

@@ -232,6 +232,46 @@
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 2",
+    "Eng": "Single ticket",
+    "Uzb": "Bir tomonga chipta",
+    "Transcription": "'sɪŋgəl 'tɪkɪt",
+    "Pos": "noun",
+    "Example": "I would like a single ticket into town, please.",
+    "ExampleUzb": "Menga shaharga bir tomonlama chipta kerak, iltimos."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Round trip",
+    "Uzb": "Borib kelish",
+    "Transcription": "raʊnd trɪp",
+    "Pos": "adj",
+    "Example": "Are you buying a round-trip ticket to Los Angeles or are you staying there?",
+    "ExampleUzb": "Los-Anjelesga borish uchun borib kelish chiptasini sotib olyapsizmi yoki u yerda qolasizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "One way ticket",
+    "Uzb": "Borish chiptasi",
+    "Transcription": "wən weɪ 'tɪkɪt",
+    "Pos": "noun",
+    "Example": "Would you like a one-way or a round-trip bus ticket?",
+    "ExampleUzb": "Borish chiptasimi yoki ikki tomonga avtobus chiptasini xohlaysizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Return ticket",
+    "Uzb": "Borish-kelish chiptasi",
+    "Transcription": "rɪ'tɜrn 'tɪkɪt",
+    "Pos": "noun",
+    "Example": "Would you like a single or a return ticket?",
+    "ExampleUzb": "Borish chiptami yoki borish-kelish chiptasini xohlaysizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
     "Eng": "Swamp",
     "Uzb": "Botqoq",
     "Transcription": "swɑmp",
@@ -272,6 +312,16 @@
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 2",
+    "Eng": "Souvenir",
+    "Uzb": "Esdalik",
+    "Transcription": "ˌsuːvə'nɪr",
+    "Pos": "noun",
+    "Example": "Wouldn't you like to come home from holiday with something more useful than lots of souvenirs?",
+    "ExampleUzb": "Ta'tildan uyga ko'plab suvenirlardan ko'ra foydaliroq narsa bilan qaytishni xohlamaysizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
     "Eng": "Paddle",
     "Uzb": "Eshkak",
     "Transcription": "'pædəl",
@@ -288,6 +338,16 @@
     "Pos": "verb",
     "Example": "Her father's medical friends had warned her about tropical diseases, but she ignored them.",
     "ExampleUzb": "Otasining shifokor do'stlari uni tropik kasalliklar haqida ogohlantirgan edi, lekin ayol ularga e'tibor bermadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Gladiator",
+    "Uzb": "Gladiator",
+    "Transcription": "'glædiˌeɪtər",
+    "Pos": "noun",
+    "Example": "You've got a chance to train and experience what it was like to fight as a gladiator.",
+    "ExampleUzb": "Sizda gladiator sifatida jang qilish nimani anglatishini mashq qilish va boshdan kechirish imkoniyati bor."
   },
   {
     "Degre": "Upper-Intermediate",
@@ -318,6 +378,26 @@
     "Pos": "adj",
     "Example": "The views from Machu Picchu are absolutely stunning.",
     "ExampleUzb": "Machu-Pikchuning manzaralari mutlaqo hayratlanarli."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Toilet",
+    "Uzb": "Hojatxona",
+    "Transcription": "'tɔɪlɪt",
+    "Pos": "noun",
+    "Example": "Can you tell me where the toilets are?",
+    "ExampleUzb": "Hojatxonalar qayerdaligini ayta olasizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Yours faithfully",
+    "Uzb": "Hurmat bilan",
+    "Transcription": "jʊrz 'feɪθfəlli",
+    "Pos": "phrase",
+    "Example": "I look forward to your reply. Yours faithfully, Nodir Azimov.",
+    "ExampleUzb": "Javobingizni kutaman. Hurmat bilan, Nodir Azimov."
   },
   {
     "Degre": "Upper-Intermediate",
@@ -362,6 +442,16 @@
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 2",
+    "Eng": "Massive",
+    "Uzb": "Juda katta",
+    "Transcription": "'mæsɪv",
+    "Pos": "adj",
+    "Example": "There was a massive queue at security control.",
+    "ExampleUzb": "Xavfsizlik nazoratida juda katta navbat bor edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
     "Eng": "Package",
     "Uzb": "Jo'natma",
     "Transcription": "'pækɪdʒ",
@@ -382,12 +472,42 @@
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 2",
+    "Eng": "Hilarious",
+    "Uzb": "Kulgili",
+    "Transcription": "hɪ'lɛriəs",
+    "Pos": "adj",
+    "Example": "Everything seemed very hilarious to me in this local festival.",
+    "ExampleUzb": "Mahalliy bayramdagi hamma narsa menga juda kulgili ko'rinardi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
     "Eng": "Muddy",
     "Uzb": "Loy",
     "Transcription": "'mədi",
     "Pos": "adj",
     "Example": "Her boots were muddy because she went for a walk in the woods after it had rained.",
     "ExampleUzb": "Yomg'irdan keyin o'rmonda sayrga chiqqani uchun etiklari loy edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Falcon",
+    "Uzb": "Lochin",
+    "Transcription": "'fɔlkən",
+    "Pos": "noun",
+    "Example": "The falcons are well trained, so it's super safe.",
+    "ExampleUzb": "Lochinlar yaxshi o'rgatilgan, shuning uchun ular juda xavfsiz."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "School playground",
+    "Uzb": "Maktab o'yingohi",
+    "Transcription": "skul 'pleɪˌgraʊnd",
+    "Pos": "noun",
+    "Example": "You know what I'd done? I had parked in a school playground!",
+    "ExampleUzb": "Men nima qilganimni bilasizmi? Men mashinamni maktab o'yingohiga qo'yibman!"
   },
   {
     "Degre": "Upper-Intermediate",
@@ -418,6 +538,46 @@
     "Pos": "noun",
     "Example": "Younger generation always have a lot of rich legacy from their ancestors.",
     "ExampleUzb": "Yosh avlod har doim ota-bobolaridan qolgan juda ko'p boy merosga ega."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Underground",
+    "Uzb": "Metro",
+    "Transcription": "ˌəndər'graʊnd",
+    "Pos": "noun",
+    "Example": "I like the free papers you can get at Underground stations.",
+    "ExampleUzb": "Menga metro bekatlarida olishingiz mumkin bo'lgan bepul qog'ozlar yoqadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Editor",
+    "Uzb": "Muharrir",
+    "Transcription": "'ɛdɪtər",
+    "Pos": "noun",
+    "Example": "He was promoted to senior editor.",
+    "ExampleUzb": "U bosh muharrir lavozimiga ko'tarildi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Queue",
+    "Uzb": "Navbat",
+    "Transcription": "kju",
+    "Pos": "noun",
+    "Example": "There was a long queue in front of the concert hall.",
+    "ExampleUzb": "Konsert zali oldida uzun navbat bor edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Inconvenient",
+    "Uzb": "Noqulay",
+    "Transcription": "ˌɪnkən'vinjənt",
+    "Pos": "adj",
+    "Example": "They lost my luggage. Just for a day, but still very inconvenient.",
+    "ExampleUzb": "Ular mening yukimni yo'qotishdi. Faqat bir kun, lekin baribir ham juda noqulay edi."
   },
   {
     "Degre": "Upper-Intermediate",
@@ -482,12 +642,52 @@
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 2",
+    "Eng": "Record",
+    "Uzb": "Rekord",
+    "Transcription": "rɪ'kɔrd",
+    "Pos": "noun",
+    "Example": "She holds the world record for the 100 metres.",
+    "ExampleUzb": "U 100 metrga yugurish bo'yicha jahon rekordini o'rnatgan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Rickshaw",
+    "Uzb": "Riksha",
+    "Transcription": "'rikʃɑ",
+    "Pos": "noun",
+    "Example": "Khasan travelled by ship, horse, rickshaw and other vehicles.",
+    "ExampleUzb": "Hasan kema, otlar, riksha va boshqa transport vositalarida sayohat qildi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Board the plane",
+    "Uzb": "Samolyotga chiqmoq",
+    "Transcription": "boʊrd ðʌ pleɪn",
+    "Pos": "phrase",
+    "Example": "The passengers started to board the plane as soon as the weather became stable.",
+    "ExampleUzb": "Ob-havo sharoiti barqarorlashgach, yo'lovchilar samolyotga chiqa boshladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
     "Eng": "Adventurous",
     "Uzb": "Sarguzashtli (Yangilikka intiluvchan)",
     "Transcription": "æd'vɛnʧərəs",
     "Pos": "adj",
     "Example": "You need to be more adventurous. Step out of your comfort zone.",
     "ExampleUzb": "Siz ko'proq yangilikka intiluvchan bo'lishingiz kerak. Yengil hayot tarzidan chiqing."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Travel trailer",
+    "Uzb": "Sayohat tirkamasi",
+    "Transcription": "'trævəl 'treɪlər",
+    "Pos": "noun",
+    "Example": "We love going on holiday with our travel trailer.",
+    "ExampleUzb": "Biz o'z sayohat tirkamamizda ta'tilga chiqishni xush ko'ramiz."
   },
   {
     "Degre": "Upper-Intermediate",
@@ -542,6 +742,16 @@
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 2",
+    "Eng": "Vacation",
+    "Uzb": "Ta'til",
+    "Transcription": "veɪ'keɪʃən",
+    "Pos": "noun",
+    "Example": "There are many interesting learning vacations that you can go on.",
+    "ExampleUzb": "Siz borishingiz mumkin bo'lgan ko'plab qiziqarli ta'lim ta'tillari mavjud."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
     "Eng": "Spiky",
     "Uzb": "Tikanli",
     "Transcription": "'spaɪki",
@@ -568,6 +778,16 @@
     "Pos": "noun",
     "Example": "She had two missions to complete while she was touring the continent.",
     "ExampleUzb": "Qit'a bo'ylab sayohati davomida u bajarishi kerak bo'lgan ikkita topshiriq bor edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Request compensation",
+    "Uzb": "Tovon puli talab qilmoq",
+    "Transcription": "rɪ'kwɛst ˌkɑmpən'seɪʃən",
+    "Pos": "phrase",
+    "Example": "I am requesting compensation for the MP3 player.",
+    "ExampleUzb": "Men MP3 pleyer uchun tovon puli talab qilmoqchiman."
   },
   {
     "Degre": "Upper-Intermediate",
@@ -612,6 +832,26 @@
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 2",
+    "Eng": "Remote",
+    "Uzb": "Uzoq",
+    "Transcription": "rɪ'moʊt",
+    "Pos": "adj",
+    "Example": "She had never imagined being able to visit such remote countries.",
+    "ExampleUzb": "U bunday uzoq mamlakatlarga borishni xayoliga ham keltirmagan edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Upset",
+    "Uzb": "Xafa",
+    "Transcription": "əp'sɛt",
+    "Pos": "adj",
+    "Example": "I was upset that my MP3 player was stolen.",
+    "ExampleUzb": "MP3 pleyerim o'g'irlanganidan xafa bo'ldim."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
     "Eng": "Delighted",
     "Uzb": "Xursand",
     "Transcription": "dɪ'laɪtɪd",
@@ -652,12 +892,82 @@
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 2",
+    "Eng": "Petrol",
+    "Uzb": "Yoqilg'i",
+    "Transcription": "'pɛtrəl",
+    "Pos": "noun",
+    "Example": "There was a long queue at the petrol station.",
+    "ExampleUzb": "Yoqilg'i quyish shaxobchasida uzun navbat paydo bo'ldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
     "Eng": "Assistance",
     "Uzb": "Yordam",
     "Transcription": "ə'sɪstəns",
     "Pos": "noun",
     "Example": "The company provides advice and assistance in finding work.",
     "ExampleUzb": "Kompaniya ish topishda maslahat va yordam beradi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Baggage",
+    "Uzb": "Yuk",
+    "Transcription": "'bægɪdʒ",
+    "Pos": "noun",
+    "Example": "Put the baggage in the trunk.",
+    "ExampleUzb": "Yukingizni yukxonaga joylang."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Luggage",
+    "Uzb": "Yuk",
+    "Transcription": "'ləgɪdʒ",
+    "Pos": "noun",
+    "Example": "They lost my luggage.",
+    "ExampleUzb": "Ular mening yukimni yo'qotishdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Lorry",
+    "Uzb": "Yuk mashinasi",
+    "Transcription": "'lɔri",
+    "Pos": "noun",
+    "Example": "There had been an accident on the motorway ahead of us – a lorry had turned over.",
+    "ExampleUzb": "Magistral yo'lda oldimizda baxtsiz hodisa yuz berdi – yuk mashinasi ag'darilib ketdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Truck",
+    "Uzb": "Yuk mashinasi",
+    "Transcription": "trək",
+    "Pos": "noun",
+    "Example": "Trucks can transport lots of goods at the same time.",
+    "ExampleUzb": "Yuk mashinalari bir vaqtning o'zida ko'plab yuklarni tashishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Sidewalk",
+    "Uzb": "Yo'lak (in american english)",
+    "Transcription": "'saɪdˌwɔk",
+    "Pos": "noun",
+    "Example": "Lots of streets in the US don't have sidewalks.",
+    "ExampleUzb": "AQShning ko'plab ko'chalarida piyodalar yo'laklari yo'q."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Pavement",
+    "Uzb": "Yo'lak (in british english)",
+    "Transcription": "'peɪvmənt",
+    "Pos": "noun",
+    "Example": "There was a lot of rubbish on the pavement.",
+    "ExampleUzb": "Yo'lak chiqitga to'la edi."
   },
   {
     "Degre": "Upper-Intermediate",
@@ -688,6 +998,16 @@
     "Pos": "noun",
     "Example": "After about half an hour, we got stuck in a traffic jam.",
     "ExampleUzb": "Taxminan yarim soatdan keyin biz tirbandlikda qoldik."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Investigate",
+    "Uzb": "O'rganib chiqmoq",
+    "Transcription": "ɪn'vɛstəˌgeɪt",
+    "Pos": "verb",
+    "Example": "I have asked the airline to investigate the incident.",
+    "ExampleUzb": "Men aviakompaniyadan voqeani o'rganib chiqishini so'radim."
   },
   {
     "Degre": "Upper-Intermediate",
@@ -728,5 +1048,15 @@
     "Pos": "phrase",
     "Example": "It would be great just to wander around the old streets and soak up the atmosphere.",
     "ExampleUzb": "Ko'hna ko'chalarni kezib, bu yerning muhitidan bahra olish naqadar ajoyib."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 2",
+    "Eng": "Rubbish",
+    "Uzb": "Chiqit",
+    "Transcription": "'rʌbɪʃ",
+    "Pos": "noun",
+    "Example": "There was a lot of rubbish on the pavement.",
+    "ExampleUzb": "Yo'lakda juda ko'p chiqit bor edi."
   }
 ]
