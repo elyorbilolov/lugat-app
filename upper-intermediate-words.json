@@ -4,180 +4,700 @@
     "Unit": "Unit 1",
     "Eng": "Establish",
     "Uzb": "Asos solmoq (O'rnatmoq)",
-    "Transcription": "ɪˈstæblɪʃ",
+    "Transcription": "ɛ'stæblɪʃ",
     "Pos": "verb",
-    "Example": "It takes time to establish trust with new colleagues.",
-    "ExampleUzb": "Yangi hamkasblar bilan ishonch o'rnatish uchun vaqt kerak."
+    "Example": "In conversations, we often try to establish shared interests.",
+    "ExampleUzb": "Suhbatlarda biz ko'pincha umumiy manfaatlarni o'rnatishga harakat qilamiz."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Have a row",
     "Uzb": "Bahslashmoq",
-    "Transcription": "hæv ə raʊ",
+    "Transcription": "hæv eɪ raʊ",
     "Pos": "phrase",
-    "Example": "The neighbors had a loud row over the parking space.",
-    "ExampleUzb": "Qo'shnilar mashina qo'yish joyi ustida baland ovozda bahslashib qolishdi."
+    "Example": "I don't want to have a row about the weather.",
+    "ExampleUzb": "Men ob-havo haqida bahslashishni xohlamayman."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Over the moon",
+    "Uzb": "Baxtdan sarxush bo'lmoq",
+    "Transcription": "'oʊvər ðʌ mun",
+    "Pos": "phrase",
+    "Example": "My sister and her husband are over the moon because they are having twins!",
+    "ExampleUzb": "Mening singlim va uning eri baxtdan sarxush bo'lishgan, chunki ular egizak farzandli bo'lishadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Instant",
+    "Uzb": "Bir zumda",
+    "Transcription": "'ɪnstənt",
+    "Pos": "adj",
+    "Example": "Texts and emails allow for instant communication but are quickly deleted.",
+    "ExampleUzb": "Matnlar va elektron pochta xabarlari bir zumda muloqot qilish imkonini beradi, lekin tezda o'chiriladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Curl",
+    "Uzb": "Burmoq",
+    "Transcription": "kɜrl",
+    "Pos": "verb",
+    "Example": "The 'come here' sign is made by curling your finger towards you.",
+    "ExampleUzb": "\"Bu yerga kel\" belgisi barmog'ingizni o'zingiz tomonga burish orqali bajariladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Consist of",
+    "Uzb": "-dan iborat bo'lmoq",
+    "Transcription": "kən'sɪst ʌv",
+    "Pos": "verb",
+    "Example": "Silbo consists of four vowels and four consonants.",
+    "ExampleUzb": "Silbo to'rt unli va to'rt undoshdan iborat."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Peasant",
+    "Uzb": "Dehqon",
+    "Transcription": "'pɛzənt",
+    "Pos": "noun",
+    "Example": "Some locals think that Silbo is a peasant language that should be left to die.",
+    "ExampleUzb": "Ba'zi mahalliy odamlar silbo dehqon tili va u yo'qolib ketishiga qo'yib berilishi kerak deb o'ylashadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Inbox",
+    "Uzb": "Elektron pochta qutisi",
+    "Transcription": "'ɪnbɒks",
+    "Pos": "noun",
+    "Example": "My inbox is too full – I need to delete some emails.",
+    "ExampleUzb": "Mening elektron pochta qutim juda to'lgan - ba'zi xatlarni o'chirishim kerak."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Interrupt",
     "Uzb": "Gapni bo'lmoq",
-    "Transcription": "ˌɪntəˈrʌpt",
+    "Transcription": "ˌɪntə'rəpt",
     "Pos": "verb",
-    "Example": "Please do not interrupt someone while they are explaining.",
-    "ExampleUzb": "Iltimos, kimdir tushuntirayotganda uning gapini bo'lmang."
+    "Example": "For communication to be successful, we need to know if it's OK to interrupt a person.",
+    "ExampleUzb": "Muloqot muvaffaqiyatli bo'lishi uchun biz odamni gapini bo'lish mumkinmi yoki yo'qmi bilishimiz kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Lead to",
+    "Uzb": "-ga olib kelmoq",
+    "Transcription": "lid tu",
+    "Pos": "verb",
+    "Example": "Getting these things wrong can lead to misunderstandings.",
+    "ExampleUzb": "Bu narsalarni noto'g'ri qabul qilish tushunmovchiliklarga olib kelishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Hear of",
+    "Uzb": "Haqida eshitmoq",
+    "Transcription": "hir ʌv",
+    "Pos": "verb",
+    "Example": "Have you heard of Silbo Gomero?",
+    "ExampleUzb": "Silbo Gomero haqida eshitganmisiz?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Arrest",
+    "Uzb": "Hibsga olmoq",
+    "Transcription": "ə'rɛst",
+    "Pos": "verb",
+    "Example": "In the Phillipines, what can you be arrested for?",
+    "ExampleUzb": "Fillipinda nima uchun hibsga olinish mumkin?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Whistle",
+    "Uzb": "Hushtak chalmoq",
+    "Transcription": "'hwɪsəl",
+    "Pos": "verb",
+    "Example": "We whistle when we want to get someone's attention.",
+    "ExampleUzb": "Biz birovning e'tiborini jalb qilmoqchi bo'lganimizda hushtak chalamiz."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "App",
+    "Uzb": "Ilova",
+    "Transcription": "æp",
+    "Pos": "noun",
+    "Example": "I've downloaded a Spanish vocabulary app for extra practice.",
+    "ExampleUzb": "Men qo'shimcha mashq qilish uchun ispancha lug'at ilovasini yuklab oldim."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Gesture",
     "Uzb": "Imo-ishora",
-    "Transcription": "ˈdʒestʃə(r)",
+    "Transcription": "'dʒɛsʧər",
     "Pos": "noun",
-    "Example": "She made a friendly gesture with her hand to welcome us.",
-    "ExampleUzb": "U bizni kutib olish uchun qo'li bilan samimiy imo-ishora qildi."
+    "Example": "I'd like to talk about gestures – the signs we make with our hands.",
+    "ExampleUzb": "Men imo-ishoralar haqida gapirmoqchiman - biz qo'llarimiz bilan qiladigan belgilar haqida."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Listen enthusiastically",
     "Uzb": "Ishtiyoq bilan tinglamoq",
-    "Transcription": "ˈlɪsn ɪnˌθjuːziˈæstɪkli",
+    "Transcription": "'lɪsən ɪnˌθuzi'æstɪkli",
     "Pos": "phrase",
-    "Example": "Good friends always listen enthusiastically to your ideas.",
-    "ExampleUzb": "Yaxshi do'stlar har doim fikrlaringizni ishtiyoq bilan tinglaydilar."
+    "Example": "It would be good if you tried to listen more enthusiastically in conversations.",
+    "ExampleUzb": "Suhbatlarda ko'proq ishtiyoq bilan tinglashga harakat qilsangiz yaxshi bo'lardi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Ravine",
+    "Uzb": "Jarlik",
+    "Transcription": "rə'vin",
+    "Pos": "noun",
+    "Example": "La Gomera's steep hills and deep ravines make it difficult to cross.",
+    "ExampleUzb": "La Gomeraning tik tepaliklari va chuqur jarliklari o'tishni qiyinlashtiradi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Cup",
+    "Uzb": "Kaft bilan to'smoq",
+    "Transcription": "kəp",
+    "Pos": "verb",
+    "Example": "One hand is cupped next to the mouth to control the whistle's direction.",
+    "ExampleUzb": "Hushtakning yo'nalishini nazorat qilish uchun kaft bilan og'izning oldi to'siladi."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Entertaining",
-    "Uzb": "Kayfiyatni ko'taruvchi (Qiziqarli)",
-    "Transcription": "ˌentəˈteɪnɪŋ",
+    "Uzb": "Kayfiyatni ko'taradigan",
+    "Transcription": "ˌɛntər'teɪnɪŋ",
     "Pos": "adj",
-    "Example": "We watched a very entertaining comedy show last night.",
-    "ExampleUzb": "Kecha tunda biz juda kayfiyatni ko'taruvchi komediya shousini tomosha qildik."
+    "Example": "We had an entertaining evening with our friends this weekend.",
+    "ExampleUzb": "Dam olish kunlarida do'stlarimiz bilan kayfiyatni ko'taradigan oqshom bo'ldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Whom",
+    "Uzb": "Kimni",
+    "Transcription": "hum",
+    "Pos": "pron",
+    "Example": "Whom do you know among these people?",
+    "ExampleUzb": "Bu odamlar orasidan kimni taniysiz?"
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Put someone at ease",
-    "Uzb": "Kimnidir xotirjam qilmoq",
-    "Transcription": "pʊt ˈsʌmwʌn æt iːz",
+    "Uzb": "Kimnidir tinchlantirmoq",
+    "Transcription": "pʊt 'səmər ət iz",
     "Pos": "phrase",
-    "Example": "The doctor's warm smile immediately put the child at ease.",
-    "ExampleUzb": "Shifokorning iliq tabassumi bolani darhol xotirjam qildi."
+    "Example": "My friend Aziz is very good at putting people at ease in new situations.",
+    "ExampleUzb": "Mening do'stim Aziz odamlarni yangi vaziyatlarda tinchlantirishda juda yaxshi."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Hit it off",
     "Uzb": "Kim bilandir chiqishib ketmoq",
-    "Transcription": "hɪt ɪt ɒf",
+    "Transcription": "hɪt ɪt ɔf",
     "Pos": "phrase",
-    "Example": "Sarah and I hit it off as soon as we met.",
-    "ExampleUzb": "Sara va men tanishishimiz bilanoq darhol chiqishib ketdik."
+    "Example": "Can you tell me about a person you hit it off with as soon as you met them?",
+    "ExampleUzb": "Uchratishingiz bilanoq chiqishib ketgan insoningiz haqida aytib bera olasizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Confidential",
+    "Uzb": "Maxfiy",
+    "Transcription": "ˌkɑnfɪ'dɛnʃəl",
+    "Pos": "adj",
+    "Example": "This information is strictly confidential.",
+    "ExampleUzb": "Ushbu ma'lumotlar qat'iy maxfiydir."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Disapprove of",
+    "Uzb": "Ma'qullamaslik",
+    "Transcription": "ˌdɪsə'pruv ʌv",
+    "Pos": "verb",
+    "Example": "Spectators whistle when they disapprove of a referee's decision.",
+    "ExampleUzb": "Tomoshabinlar hakamning qarorini ma'qullamasa, hushtak chaladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Adapt",
+    "Uzb": "Moslashtirmoq",
+    "Transcription": "ə'dæpt",
+    "Pos": "verb",
+    "Example": "The locals adapted the whistling language to Spanish.",
+    "ExampleUzb": "Mahalliy aholi hushtak chalish tilini ispan tiliga moslashtirgan."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Awkward",
     "Uzb": "Noqulay",
-    "Transcription": "ˈɔːkwəd",
+    "Transcription": "'ɔkwərd",
     "Pos": "adj",
-    "Example": "There was an awkward silence after his unexpected comment.",
-    "ExampleUzb": "Uning kutilmagan izohidan keyin noqulay sukunat cho'kdi."
+    "Example": "You've put me in an awkward position.",
+    "ExampleUzb": "Siz meni noqulay ahvolga solib qo'ydingiz."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Cc somebody into",
+    "Uzb": "Nusxa jo'natmoq",
+    "Transcription": "'si'si 'səmˌbɑdi ɪn'tu",
+    "Pos": "verb",
+    "Example": "Can you cc somebody into a handwritten letter?",
+    "ExampleUzb": "Kimgadir qo'lda yozilgan xat nusxasini jo'nata olasizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Copy in",
+    "Uzb": "Nusxa yubormoq",
+    "Transcription": "'kɑpi ɪn",
+    "Pos": "phrase",
+    "Example": "I'll copy you in on all emails relating to the project.",
+    "ExampleUzb": "Loyihaga aloqador bo'lgan barcha emaillarni nusxasini sizga jo'nataman."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Lucky",
+    "Uzb": "Omadli",
+    "Transcription": "'lʌki",
+    "Pos": "adj",
+    "Example": "If you're lucky, you'll hear the islanders whistle on La Gomera.",
+    "ExampleUzb": "Agar omadingiz kelsa, orolliklarning La Gomerada hushtak chalayotganini eshitasiz."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Islander",
+    "Uzb": "Orolda istiqomat qiluvchi",
+    "Transcription": "'aɪləndər",
+    "Pos": "noun",
+    "Example": "The islanders of La Gomera have been communicating with whistles for centuries.",
+    "ExampleUzb": "La Gomera orollarida istiqomat qiluvchilar asrlar davomida hushtak orqali muloqot qilishgan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Tray",
+    "Uzb": "Patnis",
+    "Transcription": "treɪ",
+    "Pos": "noun",
+    "Example": "Please put the letter in my tray.",
+    "ExampleUzb": "Iltimos, xatni mening patnisimga qo'ying."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Postage stamp",
+    "Uzb": "Pochta markasi",
+    "Transcription": "'poʊstɪdʒ stæmp",
+    "Pos": "noun",
+    "Example": "Do you know the cost of a postage stamp?",
+    "ExampleUzb": "Pochta markasining narxini bilasizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Appreciate",
+    "Uzb": "Qadrlamoq",
+    "Transcription": "ə'priʃiˌeɪt",
+    "Pos": "verb",
+    "Example": "There is so much to appreciate when you receive a handwritten letter.",
+    "ExampleUzb": "Qo'lda yozilgan xat olganingizda, qadrlash kerak bo'lgan narsa bor."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Coverage",
+    "Uzb": "Qamrov",
+    "Transcription": "'kəvərɪdʒ",
+    "Pos": "noun",
+    "Example": "In much of the island, you can not depend on telephone coverage.",
+    "ExampleUzb": "Orolning ko'p qismida siz telefon aloqa qamroviga tayana olmaysiz."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Tell an entertaining story",
     "Uzb": "Qiziqarli hikoya aytib bermoq",
-    "Transcription": "tel æn ˌentəˈteɪnɪŋ ˈstɔːri",
+    "Transcription": "tɛl ɑn ˌɛntər'teɪnɪŋ 'stoʊri",
     "Pos": "phrase",
-    "Example": "My grandfather knows how to tell an entertaining story.",
-    "ExampleUzb": "Bobom qiziqarli hikoya aytib berishni juda yaxshi biladi."
+    "Example": "Can you tell me an entertaining story?",
+    "ExampleUzb": "Menga qiziqarli hikoya aytib bera olasizmi?"
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Put your foot in it",
     "Uzb": "Qovun tushirmoq",
-    "Transcription": "pʊt jɔː(r) fʊt ɪn ɪt",
+    "Transcription": "pʊt jɔr fʊt ɪn ɪt",
     "Pos": "phrase",
-    "Example": "I really put my foot in it by mentioning the surprise party.",
-    "ExampleUzb": "Kutilmagan bazm haqida aytib qo'yib, rostdan ham qovun tushirdim."
+    "Example": "Can you remember a conversation when you put your foot in it?",
+    "ExampleUzb": "Qovun tushirib qo'ygan biror bir suhbatingizni eslay olasizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Birdsong",
+    "Uzb": "Qush sayrashi",
+    "Transcription": "'bɜrdsɑŋ",
+    "Pos": "noun",
+    "Example": "Lots of birdsong can be heard at dawn.",
+    "ExampleUzb": "Tongda ko'p qush sayrashini eshitish mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Handwritten",
+    "Uzb": "Qo'lda yozilgan",
+    "Transcription": "'hændˌrɪtʌn",
+    "Pos": "adj",
+    "Example": "The handwritten letter is in serious decline.",
+    "ExampleUzb": "Qo'lda xat yozish kamaymoqda."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Digital media",
+    "Uzb": "Raqamli media",
+    "Transcription": "'dɪdʒɪtəl 'midiʌ",
+    "Pos": "noun",
+    "Example": "With digital media, we write more than ever before.",
+    "ExampleUzb": "Raqamli media tufayli biz har qachongidan ham ko'proq yozyapmiz."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Cause",
+    "Uzb": "Sabab bo'lmoq",
+    "Transcription": "kɔz",
+    "Pos": "verb",
+    "Example": "Getting these things wrong can cause offence.",
+    "ExampleUzb": "Bu narsalarni noto'g'ri qabul qilish xafagarchilikka sabab bo'lishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Contribute",
+    "Uzb": "Sabab bo'lmoq",
+    "Transcription": "kən'trɪbjut",
+    "Pos": "verb",
+    "Example": "The development of mobile phones contributed to the decline of Silbo.",
+    "ExampleUzb": "Mobil telefonlarning rivojlanishi silbodan foydalanishning kamayishiga sabab bo'ldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Result in",
+    "Uzb": "Sabab bo'lmoq",
+    "Transcription": "rɪ'zəltʌɪv ɪn",
+    "Pos": "verb",
+    "Example": "In Russia it is believed that whistling indoors can result in bad luck.",
+    "ExampleUzb": "Rossiyada uyda hushtak chalish omadsizlikka olib kelishi mumkinligiga ishonishadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Bear with",
+    "Uzb": "Sabr qilmoq",
+    "Transcription": "bɜr wɪð",
+    "Pos": "phrase",
+    "Example": "Just bear with me a moment.",
+    "ExampleUzb": "Bir daqiqa sabr qiling."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Dominate the conversation",
     "Uzb": "Suhbatda ustunlik qilmoq",
-    "Transcription": "ˈdɒmɪneɪt ðə ˌkɒnvəˈseɪʃn",
+    "Transcription": "'dɑməˌneɪt ðʌ ˌkɑnvər'seɪʃən",
     "Pos": "phrase",
-    "Example": "Try not to dominate the conversation and let others speak.",
-    "ExampleUzb": "Suhbatda ustunlik qilmaslikka harakat qiling va boshqalarga ham gapirish imkonini bering."
+    "Example": "I don't like the way she always dominates the conversation.",
+    "ExampleUzb": "Uning suhbatda doim ustunlik qilishi menga yoqmaydi."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Impression",
     "Uzb": "Taassurot",
-    "Transcription": "ɪmˈpreʃn",
+    "Transcription": "ɪm'prɛʃən",
     "Pos": "noun",
-    "Example": "His polite manner left a positive impression on everyone.",
-    "ExampleUzb": "Uning xushmuomala odobi hammada ijobiy taassurot qoldirdi."
+    "Example": "When is it very important to make a good impression?",
+    "ExampleUzb": "Qachon yaxshi taassurot qoldirish juda muhim?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Line",
+    "Uzb": "Tarmoq",
+    "Transcription": "laɪn",
+    "Pos": "noun",
+    "Example": "It is a very bad line, put the phone down and I'll call you back.",
+    "ExampleUzb": "Tarmoq juda yomon, go'shakni qo'ying va men sizga qayta qo'ng'iroq qilaman."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Ban",
+    "Uzb": "Ta'qiqlamoq",
+    "Transcription": "bɑn",
+    "Pos": "verb",
+    "Example": "Mr Nodir banned his employees from whistling.",
+    "ExampleUzb": "Mister Nodir o'z xodimlariga hushtak chalishni ta'qiqlagan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Steep",
+    "Uzb": "Tik",
+    "Transcription": "stip",
+    "Pos": "adj",
+    "Example": "La Gomera has numerous steep hills.",
+    "ExampleUzb": "La Gomera ko'plab tik tepaliklarga ega."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Punctuation",
+    "Uzb": "Tinish belgilari",
+    "Transcription": "ˌpəŋkʧu'eɪʃən",
+    "Pos": "noun",
+    "Example": "Punctuation is important in written communication.",
+    "ExampleUzb": "Yozma muloqotda tinish belgilari muhim ahamiyatga ega."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Misunderstanding",
     "Uzb": "Tushunmovchilik",
-    "Transcription": "ˌmɪsʌndəˈstændɪŋ",
+    "Transcription": "ˌmɪsəndər'stændɪŋ",
     "Pos": "noun",
-    "Example": "A simple phone call cleared up the whole misunderstanding.",
-    "ExampleUzb": "Oddiy telefon qo'ng'irog'i butun tushunmovchilikka barham berdi."
+    "Example": "Getting these things wrong can lead to misunderstandings.",
+    "ExampleUzb": "Bu narsalarni noto'g'ri qabul qilish tushunmovchiliklarga olib kelishi mumkin."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Have a misunderstanding",
-    "Uzb": "Tushunmovchilikka duch kelmoq",
-    "Transcription": "hæv ə ˌmɪsʌndəˈstændɪŋ",
+    "Uzb": "Tushunmovchilik bo'lishi",
+    "Transcription": "hæv eɪ ˌmɪsəndər'stændɪŋ",
     "Pos": "phrase",
-    "Example": "They had a minor misunderstanding about the meeting time.",
-    "ExampleUzb": "Ular uchrashuv vaqti borasida kichik tushunmovchilikka duch kelishdi."
+    "Example": "People from different cultures can have a misunderstanding if they don't know each other's rules of communication.",
+    "ExampleUzb": "Turli madaniyatdagi odamlar bir-birlarining muloqot qilish qoidalarini bilmasalar, tushunmovchiliklarga duch kelishlari mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Catch up",
+    "Uzb": "Ulgurmoq",
+    "Transcription": "kæʧ ʌp",
+    "Pos": "phrase",
+    "Example": "He spent six months catching up with his studies.",
+    "ExampleUzb": "O'tkazib yuborgan darslariga ulgurish uchun u olti oy vaqtini sarfladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Attempt",
+    "Uzb": "Urinish",
+    "Transcription": "ə'tɛmpt",
+    "Pos": "noun",
+    "Example": "Several internet campaigns have sprung up in an attempt to save the art of letter-writing.",
+    "ExampleUzb": "Xat yozish san'atini saqlab qolishga urinish uchun bir nechta internet uyushmalari paydo bo'ldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Cross out",
+    "Uzb": "Ustidan chizmoq",
+    "Transcription": "krɔs aut",
+    "Pos": "phrase",
+    "Example": "If you make a mistake, just cross it out.",
+    "ExampleUzb": "Agar siz xatoga yo'l qo'ysangiz, shunchaki ustidan chizing."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Make small talk",
-    "Uzb": "Uyoq-buyoqdan gaplashmoq",
-    "Transcription": "meɪk smɔːl tɔːk",
+    "Uzb": "Uyoq-buyoqdan gaplashish",
+    "Transcription": "meɪk smɔl tɔk",
     "Pos": "phrase",
-    "Example": "We made small talk while waiting for the presentation to start.",
-    "ExampleUzb": "Taqdimot boshlanishini kutarkanmiz, uyoq-buyoqdan gaplashdik."
+    "Example": "Could you tell me how easy you find it to make small talk?",
+    "ExampleUzb": "Ayting-chi, sizga uyoq-buyoqdan gaplashish qanchalik oson?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Landline",
+    "Uzb": "Uy telefoni",
+    "Transcription": "'lændlaɪn",
+    "Pos": "noun",
+    "Example": "Could you call me back on my landline?",
+    "ExampleUzb": "Menga uy telefonimga qo'ng'iroq qila olasizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Ages",
+    "Uzb": "Uzoq vaqt",
+    "Transcription": "'eɪdʒɪz",
+    "Pos": "noun",
+    "Example": "It seems like ages since we were in touch.",
+    "ExampleUzb": "Gaplashmaganimizga uzoq vaqt bo'ldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Take up",
+    "Uzb": "Vaqtni olmoq",
+    "Transcription": "teɪk ʌp",
+    "Pos": "phrase",
+    "Example": "I won't take up any more of your time.",
+    "ExampleUzb": "Men boshqa vaqtingizni olmayman."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Volcano",
+    "Uzb": "Vulqon",
+    "Transcription": "vɑl'keɪnoʊ",
+    "Pos": "noun",
+    "Example": "An active volcano may erupt any time.",
+    "ExampleUzb": "Faol vulqon istalgan vaqtda otilishi mumkin."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Offend",
     "Uzb": "Xafa qilmoq",
-    "Transcription": "əˈfend",
+    "Transcription": "ə'fɛnd",
     "Pos": "verb",
-    "Example": "I did not mean to offend you with my honest question.",
-    "ExampleUzb": "Ochig'ini so'ragan savolim bilan sizni xafa qilmoqchi emasdim."
+    "Example": "The weather is seen as a topic which is unlikely to offend anyone.",
+    "ExampleUzb": "Ob-havo hech kimni xafa qilmaydigan mavzu sifatida ko'riladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Exchange news",
+    "Uzb": "Yangilik almashish",
+    "Transcription": "ɪks'ʧeɪndʒ nju:z",
+    "Pos": "phrase",
+    "Example": "We can exchange news by email, text or letter.",
+    "ExampleUzb": "Biz yangiliklarni elektron pochta, matn yoki xat orqali almashishimiz mumkin."
   },
   {
     "Degre": "Upper-Intermediate",
     "Unit": "Unit 1",
     "Eng": "Make a good impression",
     "Uzb": "Yaxshi taassurot qoldirmoq",
-    "Transcription": "meɪk ə ɡʊd ɪmˈpreʃn",
+    "Transcription": "meɪk eɪ gʊd ɪm'prɛʃən",
     "Pos": "phrase",
-    "Example": "Dress neatly if you want to make a good impression.",
-    "ExampleUzb": "Agar yaxshi taassurot qoldirmoqchi bo'lsangiz, ozoda kiyining."
+    "Example": "You want to make a good impression in an interview.",
+    "ExampleUzb": "Siz suhbat davomida yaxshi taassurot qoldirishni xohlaysiz."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Correspondence",
+    "Uzb": "Yozishma",
+    "Transcription": "ˌkɔrɪ'spɑndəns",
+    "Pos": "noun",
+    "Example": "What correspondence will we leave behind for future generations?",
+    "ExampleUzb": "Biz kelajak avlodlar uchun qanday yozishmalarni qoldiramiz?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Handwriting",
+    "Uzb": "Yozuv",
+    "Transcription": "'hændˌraɪtɪŋ",
+    "Pos": "noun",
+    "Example": "His handwriting is very hard to read.",
+    "ExampleUzb": "Uning yozuvini o'qish juda qiyin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Emoticon",
+    "Uzb": "Yuz ifodasini bildiruvchi rasm va belgilar",
+    "Transcription": "ə'mōdəˌkän",
+    "Pos": "noun",
+    "Example": "We often use emoticons instead of expressing our feelings.",
+    "ExampleUzb": "Biz ko'pincha his-tuyg'ularimizni ifodalash o'rniga yuz ifodasini bildiruvchi rasm va belgilardan foydalanamiz."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Die out",
+    "Uzb": "Yo'qolib ketmoq",
+    "Transcription": "di aut",
+    "Pos": "phrase",
+    "Example": "If letters died out completely, that would be the greatest loss to our culture.",
+    "ExampleUzb": "Agar xat yozish butunlay yo'qolib ketsa, bu bizning madaniyatimiz uchun eng katta yo'qotish bo'lgan bo'lar edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Stationery",
+    "Uzb": "O'quv qurollari",
+    "Transcription": "'steɪʃəˌnɛri",
+    "Pos": "noun",
+    "Example": "Newspapers have reported a rise in stationery sales.",
+    "ExampleUzb": "Gazetalar o'quv qurollari savdosi oshgani haqida xabar berishdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Delete",
+    "Uzb": "O'chirib tashlamoq",
+    "Transcription": "dɪ'lit",
+    "Pos": "verb",
+    "Example": "Texts and emails are quickly deleted, while letters stay around for longer.",
+    "ExampleUzb": "Matnlar va elektron pochta xabarlari tezda o'chiriladi, xatlar esa uzoqroq qoladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Extraordinary",
+    "Uzb": "G'ayrioddiy",
+    "Transcription": "ɪk'strɔrˌdənɛri",
+    "Pos": "adj",
+    "Example": "Silbo is an extraordinary language which is whistled rather than spoken.",
+    "ExampleUzb": "Silbo g'ayrioddiy til bo'lib, unda gapirishdan ko'ra hushtak chalinadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 1",
+    "Eng": "Confuse",
+    "Uzb": "Chalkashtirmoq",
+    "Transcription": "kən'fjuz",
+    "Pos": "verb",
+    "Example": "It's easy to confuse Silbo with birdsong.",
+    "ExampleUzb": "Silboni qushlarning sayrashi bilan chalkashtirib yuborish oson."
   },
   {
     "Degre": "Upper-Intermediate",
@@ -397,7 +917,7 @@
     "Transcription": "jʊrz 'feɪθfəlli",
     "Pos": "phrase",
     "Example": "I look forward to your reply. Yours faithfully, Nodir Azimov.",
-    "ExampleUzb": "Javobingizni kutaman. Hurmat bilan, Nodir Azimov."
+    "ExampleUzb": "Javobingizni kutaman. Hurmat bilan, Nodir Azimov"
   },
   {
     "Degre": "Upper-Intermediate",
@@ -1058,5 +1578,795 @@
     "Pos": "noun",
     "Example": "There was a lot of rubbish on the pavement.",
     "ExampleUzb": "Yo'lakda juda ko'p chiqit bor edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Benefit",
+    "Uzb": "Afzallik",
+    "Transcription": "'bɛnəfɪt",
+    "Pos": "noun",
+    "Example": "You will appreciate the benefits of learning something new.",
+    "ExampleUzb": "Siz yangi narsalar o'rganish afzalliklarining qadriga yetasiz."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Significance",
+    "Uzb": "Ahamiyat",
+    "Transcription": "sɪg'nɪfəkəns",
+    "Pos": "noun",
+    "Example": "Gold has a special significance in some countries.",
+    "ExampleUzb": "Ba'zi mamlakatlarda oltin alohida ahamiyatga ega."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Stay in contact",
+    "Uzb": "Aloqada bo'lmoq",
+    "Transcription": "steɪ ɪn 'kɑntækt",
+    "Pos": "phrase",
+    "Example": "It is easy not to stay in contact with friends who are far away.",
+    "ExampleUzb": "Uzoqdagi do'stlar bilan aloqada bo'lish oson emas."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Relevance",
+    "Uzb": "Aloqadorlik",
+    "Transcription": "'rɛləvəns",
+    "Pos": "noun",
+    "Example": "It doesn't matter because it doesn't have any relevance.",
+    "ExampleUzb": "Bu muhim emas, chunki uni bunga aloqasi yo'q."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Asteroid",
+    "Uzb": "Asteroid",
+    "Transcription": "'æstəˌrɔɪd",
+    "Pos": "noun",
+    "Example": "Gold may have been brought to Earth by asteroids.",
+    "ExampleUzb": "Oltin Yerga asteroidlar tomonidan olib kelingan bo'lishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Fritter away",
+    "Uzb": "Bekorga sarflamoq",
+    "Transcription": "'frɪtər ə'weɪ",
+    "Pos": "phrase",
+    "Example": "Alex feels we fritter away too much time.",
+    "ExampleUzb": "Aleksning fikricha, biz juda ko'p vaqtimizni bekorga sarflaymiz."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Moreover",
+    "Uzb": "Bundan tashqari",
+    "Transcription": "moʊr'oʊvər",
+    "Pos": "adv",
+    "Example": "Moreover, wearable technology may mean that we are available to our employers all the time.",
+    "ExampleUzb": "Bundan tashqari, olib yuriladigan texnologiyalar bizning ish beruvchilarimiz uchun har doim aloqada ekanligimizni anglatishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Encouragement",
+    "Uzb": "Dalda",
+    "Transcription": "ɛn'kɜrɪdʒmənt",
+    "Pos": "noun",
+    "Example": "He needs to be given some encouragement to plan effectively for his future.",
+    "ExampleUzb": "U o'z kelajagini samarali rejalashtirishi uchun unga biroz dalda berish kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Get on",
+    "Uzb": "Davom ettirmoq",
+    "Transcription": "ɡɛt ɑn",
+    "Pos": "phrase",
+    "Example": "If you want to get on in your career, you have to stay in touch with changes in your field.",
+    "ExampleUzb": "Agar siz o'z karyerangizni muvaffaqiyatli davom ettirmoqchi bo'lsangiz, sohangizdagi o'zgarishlardan doim xabardor bo'lishingiz kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Wisdom",
+    "Uzb": "Donishmandlik",
+    "Transcription": "'wɪzdəm",
+    "Pos": "noun",
+    "Example": "Older people have greater wisdom because of their life experience.",
+    "ExampleUzb": "Keksa odamlar hayotiy tajribasi tufayli ko'proq donishmandlikka ega."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Achieve",
+    "Uzb": "Erishmoq",
+    "Transcription": "ə'tʃiv",
+    "Pos": "verb",
+    "Example": "Most people underestimate what can be achieved in a year.",
+    "ExampleUzb": "Ko'pchilik bir yil ichida nimaga erishish mumkinligiga yetarlicha baho bermaydi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Freedom",
+    "Uzb": "Erkinlik",
+    "Transcription": "'fridəm",
+    "Pos": "noun",
+    "Example": "Having enough money gives you the freedom to do what you want.",
+    "ExampleUzb": "Yetarli pulga ega bo'lish sizga xohlagan narsani qilish erkinligini beradi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Variation",
+    "Uzb": "Farq",
+    "Transcription": "ˌvɜri'eɪʃən",
+    "Pos": "noun",
+    "Example": "There isn't much variation in these exercises.",
+    "ExampleUzb": "Ushbu mashqlarda juda ko'p farq yo'q."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Yield",
+    "Uzb": "Hosil",
+    "Transcription": "jild",
+    "Pos": "noun",
+    "Example": "If you work hard the yield will be huge in Autumn.",
+    "ExampleUzb": "Agar siz qattiq mehnat qilsangiz, kuzda hosil juda ko'p bo'ladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Mankind",
+    "Uzb": "Insoniyat",
+    "Transcription": "ˌmæn'kaɪnd",
+    "Pos": "noun",
+    "Example": "Gold has always been of great importance to mankind.",
+    "ExampleUzb": "Oltin har doim insoniyat uchun katta ahamiyatga ega bo'lgan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Invent",
+    "Uzb": "Ixtiro qilmoq",
+    "Transcription": "ɪn'vɛnt",
+    "Pos": "verb",
+    "Example": "A lot of new jobs will be invented in the near future.",
+    "ExampleUzb": "Yaqin kelajakda ko'plab yangi kasblar ixtiro qilinadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Bravery",
+    "Uzb": "Jasorat",
+    "Transcription": "'breɪvəri",
+    "Pos": "noun",
+    "Example": "The firefighter received a gold medal for bravery.",
+    "ExampleUzb": "O't o'chiruvchi jasorati uchun oltin medal oldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Entrance",
+    "Uzb": "Kirish",
+    "Transcription": "'ɛntrəns",
+    "Pos": "noun",
+    "Example": "I can't find the entrance to the shop.",
+    "ExampleUzb": "Do'konga kirish eshigini topa olmayapman."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Introduction",
+    "Uzb": "Kirish",
+    "Transcription": "ˌɪntrə'dəkʃən",
+    "Pos": "noun",
+    "Example": "The introduction of a text is the start of the text.",
+    "ExampleUzb": "Matnning kirish qismi matnning boshlanishi hisoblanadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Closet",
+    "Uzb": "Kiyim javoni",
+    "Transcription": "'klɑzɪt",
+    "Pos": "noun",
+    "Example": "It is a good idea to rearrange your closet so that you don't waste time looking for clothes.",
+    "ExampleUzb": "Kiyim-kechak izlashga vaqt sarflamaslik uchun kiyim javonini qayta tartibga solish yaxshi fikr."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Multitude",
+    "Uzb": "Ko'plab",
+    "Transcription": "'məltəˌtud",
+    "Pos": "noun",
+    "Example": "This case has raised a multitude of questions.",
+    "ExampleUzb": "Bu holat ko'plab savollarni tug'dirdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Stick at",
+    "Uzb": "Mahkam tutmoq",
+    "Transcription": "stɪk ət",
+    "Pos": "phrase",
+    "Example": "Employers need to see that you can stick at something, even when it's difficult.",
+    "ExampleUzb": "Ish beruvchilar, hatto qiyin bo'lsa ham, biror narsani mahkam tuta olishingizni ko'rishi kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Proficient",
+    "Uzb": "Malakali",
+    "Transcription": "prə'fɪʃənt",
+    "Pos": "adj",
+    "Example": "Younger generations will be much more proficient at IT.",
+    "ExampleUzb": "Yosh avlod IT sohasida ancha malakali bo'ladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Reference",
+    "Uzb": "Manba",
+    "Transcription": "'rɛfərəns",
+    "Pos": "noun",
+    "Example": "Please, give a list of the books used for your article in the reference.",
+    "ExampleUzb": "Iltimos, ma'lumotnomada maqolangiz uchun foydalanilgan kitoblarning ro'yxatini manbada ko'rsating."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Consultant",
+    "Uzb": "Maslahatchi",
+    "Transcription": "kən'səltənt",
+    "Pos": "noun",
+    "Example": "Careers consultant John thinks that the world of work will change fast.",
+    "ExampleUzb": "Karyera bo'yicha maslahatchi Jonning fikricha, kasb dunyosi tez o'zgaradi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Inheritance",
+    "Uzb": "Meros",
+    "Transcription": "ɪn'hɛrɪtəns",
+    "Pos": "noun",
+    "Example": "The gold necklace was part of her inheritance.",
+    "ExampleUzb": "Oltin marjon uning merosining bir qismi edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Customization",
+    "Uzb": "Moslashtirish",
+    "Transcription": "ˌkʌs.tə.maɪˈzeɪ.ʃən",
+    "Pos": "noun",
+    "Example": "Customization means providing goods and services tailored to what people want.",
+    "ExampleUzb": "Moslashtirish deganda odamlar xohlagan narsaga moslashtirilgan tovarlar va xizmatlarni taqdim etish tushuniladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Flexibility",
+    "Uzb": "Moslashuvchanlik",
+    "Transcription": "ˌflɛksʌ'bɪlʌti",
+    "Pos": "noun",
+    "Example": "Flexibility is very important; you need to plan, but also use opportunities in your job.",
+    "ExampleUzb": "Moslashuvchanlik juda muhim; siz rejalashtirishingiz kerak, shuningdek ishingizda imkoniyatlardan ham foydalanish kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Self-driving",
+    "Uzb": "Mustaqil boshqaruvli",
+    "Transcription": "sɛlf 'draɪvɪŋ",
+    "Pos": "adj",
+    "Example": "In the future, we'll have self-driving vehicles.",
+    "ExampleUzb": "Kelajakda bizda mustaqil boshqaruvli mashinalar paydo bo'ladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Stuff",
+    "Uzb": "Narsalar",
+    "Transcription": "stəf",
+    "Pos": "noun",
+    "Example": "You can learn a lot of stuff on the job.",
+    "ExampleUzb": "Ishda siz ko'p narsalarni o'rganishingiz mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Intention",
+    "Uzb": "Niyat",
+    "Transcription": "ɪn'tɛnʃən",
+    "Pos": "noun",
+    "Example": "It is my intention to be better at planning.",
+    "ExampleUzb": "Reja tuzishda yaxshi bo'lish niyatim bor."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Think ahead",
+    "Uzb": "Oldindan o'ylab ko'rmoq",
+    "Transcription": "θɪŋk ə'hɛd",
+    "Pos": "phrase",
+    "Example": "You need to think ahead about what experience you may need in the future.",
+    "ExampleUzb": "Kelajakda qanday tajriba kerak bo'lishi mumkinligi haqida oldindan o'ylab ko'rishingiz kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "As good as gold",
+    "Uzb": "Oltin kabi yaxshi",
+    "Transcription": "Æz gʊd æz goʊld",
+    "Pos": "phrase",
+    "Example": "Particularly well-behaved children are 'as good as gold'.",
+    "ExampleUzb": "Ayniqsa, yaxshi xulqli bolalar \"oltin kabi\"dir."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Overestimate",
+    "Uzb": "Ortiqcha baho bermoq",
+    "Transcription": "ˌoʊvər'ɛstəˌmɪt",
+    "Pos": "verb",
+    "Example": "Never overestimate your abilities before you try them in a real life.",
+    "ExampleUzb": "O'z qobiliyatlaringizga, haqiqiy hayotda sinab ko'rmaguncha, ortiqcha baho bermang."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Build foundations",
+    "Uzb": "Poydevor qurish",
+    "Transcription": "bɪld faʊn'deɪʃən",
+    "Pos": "phrase",
+    "Example": "According to Stephen Covey, it is important, but not urgent to build foundations.",
+    "ExampleUzb": "Stiven Kovining fikricha, poydevor qurish muhim, ammo shoshilinch emas."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Throw your money around",
+    "Uzb": "Pulni sovurmoq",
+    "Transcription": "θroʊ jɔr 'məni ə'raʊnd",
+    "Pos": "phrase",
+    "Example": "Don't throw your money around- try to save it.",
+    "ExampleUzb": "Pulingizni sovurmang - uni tejashga harakat qiling."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Take for granted",
+    "Uzb": "Qadriga yetmaslik",
+    "Transcription": "teɪk fɔr 'græntʌd",
+    "Pos": "phrase",
+    "Example": "Many jobs we take for granted will disappear.",
+    "ExampleUzb": "Biz qadriga yetmaydigan ko'plab kasblar yo'qoladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Treasure",
+    "Uzb": "Qadrlamoq",
+    "Transcription": "'trɛʃər",
+    "Pos": "verb",
+    "Example": "Gold is particularly treasured in the Middle East, China and India.",
+    "ExampleUzb": "Oltin ayniqsa Yaqin Sharq, Xitoy va Hindistonda qadrlanadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Have a heart of gold",
+    "Uzb": "Qalbi ochiq bo'lmoq",
+    "Transcription": "hæv eɪ hɑrt ʌv goʊld",
+    "Pos": "phrase",
+    "Example": "My grandfather had a heart of gold. We all liked him very much.",
+    "ExampleUzb": "Bobom qalbi ochiq inson edi. Barchamiz uni juda yaxshi ko'rardik."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Diabetes",
+    "Uzb": "Qand kasalligi",
+    "Transcription": "ˌdaɪə'bitɪs",
+    "Pos": "noun",
+    "Example": "One in three adults today will have developed diabetes by the time they are sixty.",
+    "ExampleUzb": "Bugungi kunda har uchinchi katta yoshli odam oltmish yoshida qand kasalligiga chalinadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Curiosity",
+    "Uzb": "Qiziquvchanlik",
+    "Transcription": "ˌkjʊri'ɑsɪti",
+    "Pos": "noun",
+    "Example": "Curiosity is the main reason of many great inventions.",
+    "ExampleUzb": "Qiziquvchanlik ko'plab buyuk ixtirolarning asosiy sababi sanaladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Device",
+    "Uzb": "Qurilma",
+    "Transcription": "dɪ'vaɪs",
+    "Pos": "noun",
+    "Example": "We now have smart devices which allow us to turn appliances on and off from a distance.",
+    "ExampleUzb": "Endilikda bizda jihozlarni masofadan boshqarish imkonini beruvchi aqlli qurilmalar bor."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Construction worker",
+    "Uzb": "Quruvchi",
+    "Transcription": "kən'strəkʃən 'wɜrkər",
+    "Pos": "noun",
+    "Example": "I think construction workers will work very differently in the future.",
+    "ExampleUzb": "O'ylaymanki, quruvchilar kelajakda juda boshqacha ishlaydilar."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Do your best",
+    "Uzb": "Qo'lidan kelgancha harakat qilmoq",
+    "Transcription": "du jɔr bɛst",
+    "Pos": "phrase",
+    "Example": "Please do your best to finish this task till the due time.",
+    "ExampleUzb": "Iltimos, ushbu vazifani belgilangan muddatgacha yakunlash uchun qo'lingizdan kelgancha harakat qiling."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Effective",
+    "Uzb": "Samarali",
+    "Transcription": "ɪ'fɛktɪv",
+    "Pos": "adj",
+    "Example": "Stephen Covey's book describes how highly effective people plan their lives.",
+    "ExampleUzb": "Stiven Kovining kitobida samaradorligi yuqori bo'lgan odamlar o'z hayotlarini qanday rejalashtirishlari tasvirlangan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Invest",
+    "Uzb": "Sarmoya kiritmoq",
+    "Transcription": "ɪn'vɛst",
+    "Pos": "verb",
+    "Example": "More people should invest in their future by thinking about what they really want to do.",
+    "ExampleUzb": "Ko'proq odamlar o'z kelajagiga sarmoya kiritib, nima qilishni xohlashlari haqida o'ylashlari kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Generosity",
+    "Uzb": "Saxiylik",
+    "Transcription": "ˌdʒɛnə'rɑsɪti",
+    "Pos": "noun",
+    "Example": "Some famous people are known for their generosity.",
+    "ExampleUzb": "Ba'zi mashhur odamlar o'zlarining saxiyligi bilan tanilgan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Healthcare",
+    "Uzb": "Sog'liqni saqlash",
+    "Transcription": "'hɛlθˌker",
+    "Pos": "noun",
+    "Example": "Because of our ageing population, there will be more jobs in the healthcare sector.",
+    "ExampleUzb": "Keksayib borayotgani aholi sababli sog'liqni saqlash sohasida ish o'rinlari ko'payadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Invitation",
+    "Uzb": "Taklifnoma",
+    "Transcription": "ˌɪnvɪ'teɪʃən",
+    "Pos": "noun",
+    "Example": "I received an invitation to a talk about career development.",
+    "ExampleUzb": "Men karyera rivojlanishi haqidagi ma'ruzaga taklifnoma oldim."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Civilization",
+    "Uzb": "Tamaddun",
+    "Transcription": "ˌsɪvəlɪ'zeɪʃən",
+    "Pos": "noun",
+    "Example": "The Incas were an ancient civilization that made beautiful gold artefacts.",
+    "ExampleUzb": "Inklar go'zal oltin buyumlar yasagan qadimiy tamaddunda edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Scarcity",
+    "Uzb": "Tanqislik",
+    "Transcription": "'skɛrsɪti",
+    "Pos": "noun",
+    "Example": "In a time of scarcity, people don't have enough to eat.",
+    "ExampleUzb": "Tanqislik davrida odamlar to'yib ovqatlanmaydilar."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Wearable",
+    "Uzb": "Taqiladigan",
+    "Transcription": "'wɜrəbəl",
+    "Pos": "adj",
+    "Example": "People love wearable technology, but there are downsides to it.",
+    "ExampleUzb": "Odamlar taqiladigan texnologiyani yaxshi ko'radilar, ammo uning kamchiliklari ham bor."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Capture the imagination",
+    "Uzb": "Tasavvurni egallamoq",
+    "Transcription": "'kæptʃər ðʌ ɪˌmædʒə'neɪʃən",
+    "Pos": "phrase",
+    "Example": "Beautiful, rare and useful, gold has captured our imagination for centuries.",
+    "ExampleUzb": "Chiroyli, noyob va foydali oltin asrlar davomida bizning tasavvurimizni egallab oldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Give up",
+    "Uzb": "Taslim bo'lmoq",
+    "Transcription": "gɪv ʌp",
+    "Pos": "phrase",
+    "Example": "Employers like to see that you don't give up easily if a job is difficult.",
+    "ExampleUzb": "Ish beruvchilar, agar ish qiyin bo'lsa, osongina taslim bo'lmasligingizni ko'rishni xohlaydilar."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Ready-prepared",
+    "Uzb": "Tayyor",
+    "Transcription": "'rɛdi prɪ'pɜrd",
+    "Pos": "adj",
+    "Example": "Ready-prepared meals can be just as good as home-cooked food.",
+    "ExampleUzb": "Tayyor ovqatlar uyda pishirilgan ovqat kabi yaxshi bo'lishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Vehicle",
+    "Uzb": "Transport vositasi",
+    "Transcription": "'viɪkəl",
+    "Pos": "noun",
+    "Example": "Certain vehicles, such as trains and buses, probably won't have drivers.",
+    "ExampleUzb": "Poyezdlar va avtobuslar kabi ba'zi transport vositalarida haydovchi bo'lmasligi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Make the most of",
+    "Uzb": "To'liq foydalanib qolmoq",
+    "Transcription": "meɪk ðʌ moʊst ʌv",
+    "Pos": "phrase",
+    "Example": "We are in London for only three days. Let's make the most of it.",
+    "ExampleUzb": "Biz Londonda atigi uch kun bo'lamiz. Keling, bundan to'liq foydalanib qolaylik."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Choose the right time",
+    "Uzb": "To'g'ri vaqtni tanlamoq",
+    "Transcription": "tʃuz ðʌ raɪt taɪm",
+    "Pos": "phrase",
+    "Example": "We have to choose the right time to tell people important news.",
+    "ExampleUzb": "Biz odamlarga muhim yangiliklarni aytib berish uchun to'g'ri vaqtni tanlashimiz kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Home-cooked",
+    "Uzb": "Uyda pishirilgan",
+    "Transcription": "hoʊm kʊkt",
+    "Pos": "adj",
+    "Example": "I would be happier having just a simple, home-cooked meal.",
+    "ExampleUzb": "Men oddiy, uyda pishirilgan taomdan xursand bo'lgan bo'lardim."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Run out of time",
+    "Uzb": "Vaqti etmasligi",
+    "Transcription": "rən aʊt ʌv taɪm",
+    "Pos": "phrase",
+    "Example": "I still have a lot to do and I'm running out of time.",
+    "ExampleUzb": "Hali qiladigan ishlarim ko'p va vaqtim etmayapti."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "While away time",
+    "Uzb": "Vaqtni bekorga o'tkazmoq",
+    "Transcription": "hwaɪl ə'weɪ taɪm",
+    "Pos": "phrase",
+    "Example": "We often while away time on things which are not important.",
+    "ExampleUzb": "Biz ko'pincha muhim bo'lmagan narsalarga vaqtimizni o'tkazamiz."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Kill time",
+    "Uzb": "Vaqtni o'tkazmoq",
+    "Transcription": "kɪl taɪm",
+    "Pos": "phrase",
+    "Example": "I killed time until all my friends arrived at the station.",
+    "ExampleUzb": "Men do'stlarim kelguncha, vaqtni kutib o'tkazdim."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Set aside time",
+    "Uzb": "Vaqt ajratmoq",
+    "Transcription": "sɛt ə'saɪd taɪm",
+    "Pos": "phrase",
+    "Example": "It is important to set aside time to plan for your future.",
+    "ExampleUzb": "Kelajagingizni rejalashtirish uchun vaqt ajratish muhimdir."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Be short of time",
+    "Uzb": "Vaqt yetishmasligi",
+    "Transcription": "bi ʃɔrt ʌv taɪm",
+    "Pos": "phrase",
+    "Example": "I can't go shopping – I'm really short of time and money.",
+    "ExampleUzb": "Men xarid qila olmayman - haqiqatan ham vaqtim va pulim kam."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Virtual reality",
+    "Uzb": "Virtual voqelik",
+    "Transcription": "'vɜrtʃuəl ri'ælɪti",
+    "Pos": "noun",
+    "Example": "In 2025, people will be going on virtual reality holidays.",
+    "ExampleUzb": "2025 yilda odamlar virtual voqelik ta'tillariga boradilar."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Lose touch",
+    "Uzb": "Xabardor bo'lmaslik",
+    "Transcription": "luz tətʃ",
+    "Pos": "phrase",
+    "Example": "It is very easy to lose touch with changes in your area of work.",
+    "ExampleUzb": "Ish sohangizdagi o'zgarishlardan xabardor bo'lmay qolish juda oson."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Well-behaved",
+    "Uzb": "Yaxshi xulqli",
+    "Transcription": "wɛl bɪ'heɪvd",
+    "Pos": "adj",
+    "Example": "Well-behaved children are sometimes said to be 'as good as gold'.",
+    "ExampleUzb": "Yaxshi xulqli bolalarni ba'zan \"oltin kabi yaxshi\" deyishadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Assistance",
+    "Uzb": "Yordam",
+    "Transcription": "ə'sɪstəns",
+    "Pos": "noun",
+    "Example": "I need some assistance in choosing a gold ring.",
+    "ExampleUzb": "Menga tilla uzuk tanlashda yordam kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Achievement",
+    "Uzb": "Yutuq",
+    "Transcription": "ə'tʃivmənt",
+    "Pos": "noun",
+    "Example": "Winning a gold medal is quite an achievement.",
+    "ExampleUzb": "Oltin medalni qo'lga kiritish juda katta yutuq."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Enjoyment",
+    "Uzb": "Zavq",
+    "Transcription": "ɛn'dʒɔɪmənt",
+    "Pos": "noun",
+    "Example": "Some people get lots of enjoyment from shopping.",
+    "ExampleUzb": "Ba'zi odamlar xarid qilishdan katta zavq olishadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Golden opportunity",
+    "Uzb": "Zo'r imkoniyat",
+    "Transcription": "'goʊldən ˌɑːpər'tuːnəti",
+    "Pos": "phrase",
+    "Example": "Do not miss this golden opportunity to show your talent.",
+    "ExampleUzb": "O'z iqtidoringizni ko'rsatishdek bunday zo'r imkoniyatni qo'ldan boy bermang."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Measurement",
+    "Uzb": "O'lchov",
+    "Transcription": "'mɛʒərmənt",
+    "Pos": "noun",
+    "Example": "Take your measurement to make sure the ring will fit.",
+    "ExampleUzb": "Uzuk mos kelishiga ishonch hosil qilish uchun o'lchovingizni oling."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Measurable",
+    "Uzb": "O'lchovli",
+    "Transcription": "'mɛʒərəbəl",
+    "Pos": "adj",
+    "Example": "Make sure your goals are specific and measurable.",
+    "ExampleUzb": "Maqsadlaringiz aniq va o'lchovli ekanligiga ishonch hosil qiling."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Drop out",
+    "Uzb": "O'qishni tashlab ketmoq",
+    "Transcription": "drɑp aʊt",
+    "Pos": "phrase",
+    "Example": "Even successful business people drop out of university.",
+    "ExampleUzb": "Hatto muvaffaqiyatli ishbilarmonlar ham universitetni tashlab ketishadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Pick up",
+    "Uzb": "O'rganmoq",
+    "Transcription": "pɪk ʌp",
+    "Pos": "phrase",
+    "Example": "You can pick up a lot of things you need to know on the job.",
+    "ExampleUzb": "Ishda bilishingiz kerak bo'lgan juda ko'p narsalarni o'rganishingiz mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Adjustment",
+    "Uzb": "O'zgartirish",
+    "Transcription": "ə'dʒʌstmənt",
+    "Pos": "noun",
+    "Example": "Making a few adjustments to your life can make you much happier.",
+    "ExampleUzb": "Hayotingizga bir nechta o'zgartirishlar kiritish sizni yanada baxtli his qilishingizga sabab bo'ladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Specific",
+    "Uzb": "O'ziga xos",
+    "Transcription": "spɪ'sɪfɪk",
+    "Pos": "adj",
+    "Example": "IT skills won't be seen as specific skills in the future.",
+    "ExampleUzb": "IT ko'nikmalari kelajakda o'ziga xos ko'nikmalar sifatida ko'rilmaydi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Know your stuff",
+    "Uzb": "O'z ishining ustasi bo'lmoq",
+    "Transcription": "noʊ jɔr stəf",
+    "Pos": "phrase",
+    "Example": "If you know your stuff, employers don't care if you've got a degree or not.",
+    "ExampleUzb": "Agar siz o'z ishining ustasi bo'lsangiz, ish beruvchilar sizning ilmiy darajangiz bormi yoki yo'qligiga ahamiyat bermaydilar."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 3",
+    "Eng": "Robbery",
+    "Uzb": "O'g'irlik",
+    "Transcription": "'rɑbəri",
+    "Pos": "noun",
+    "Example": "The bank officer reported the police about the robbery.",
+    "ExampleUzb": "Bank xodimi o'g'irlik haqida politsiyaga xabar berdi."
   }
 ]
