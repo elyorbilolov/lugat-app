@@ -2368,5 +2368,665 @@
     "Pos": "noun",
     "Example": "The bank officer reported the police about the robbery.",
     "ExampleUzb": "Bank xodimi o'g'irlik haqida politsiyaga xabar berdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Silly",
+    "Uzb": "Ahmoqona",
+    "Transcription": "'sɪli",
+    "Pos": "adj",
+    "Example": "Having fun with colleagues on a slide might just be a silly waste of time.",
+    "ExampleUzb": "Sirpanchiqda hamkasblar bilan vaqtichog'lik qilish vaqtni axmoqona behuda sarflash bo'lishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Remarkable",
+    "Uzb": "Ajoyib",
+    "Transcription": "ri'mɑrkəbəl",
+    "Pos": "adj",
+    "Example": "Recently, we have seen some remarkable inventions.",
+    "ExampleUzb": "Yaqinda biz ajoyib ixtirolarni ko'rdik."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Functional",
+    "Uzb": "Amaliy",
+    "Transcription": "'fəŋkʃənəl",
+    "Pos": "adj",
+    "Example": "Inventions need to be functional to be popular.",
+    "ExampleUzb": "Ixtirolar ommabop bo'lishi uchun amaliy bo'lishi kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Practical",
+    "Uzb": "Amaliy (Foydali)",
+    "Transcription": "'præktɪkəl",
+    "Pos": "adj",
+    "Example": "The low-cost incubator is a very practical invention.",
+    "ExampleUzb": "Arzon narxdagi inkubator juda foydali ixtirodir."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Swing",
+    "Uzb": "Arg'imchoq",
+    "Transcription": "swɪŋ",
+    "Pos": "noun",
+    "Example": "Chatting to colleagues on a swing might make you feel more relaxed.",
+    "ExampleUzb": "Arg'imchoqda hamkasblar bilan suhbatlashish sizni yanada xotirjam his qilishga yordam berishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Attach",
+    "Uzb": "Biriktirmoq",
+    "Transcription": "ə'tætʃ",
+    "Pos": "verb",
+    "Example": "The invention Xarius can be attached to most things and used to generate electricity.",
+    "ExampleUzb": "Xarius ixtirosi ko'p narsalarga biriktirilishi va elektr energiyasini ishlab chiqarish uchun ishlatilishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Childish",
+    "Uzb": "Bolalarcha",
+    "Transcription": "'tʃaɪldɪʃ",
+    "Pos": "adj",
+    "Example": "Some inventions may seem very childish, but are actually quite practical.",
+    "ExampleUzb": "Ba'zi ixtirolar juda bolalarcha tuyulishi mumkin, lekin aslida anchagina foydali."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Spark",
+    "Uzb": "Boshlab bermoq",
+    "Transcription": "spɑrk",
+    "Pos": "verb",
+    "Example": "Chatting with colleagues at work may spark some bright ideas.",
+    "ExampleUzb": "Korxonada hamkasblar bilan suhbat ajoyib g'oyalarni boshlab berishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Manage",
+    "Uzb": "Boshqarmoq",
+    "Transcription": "'mænɪdʒ",
+    "Pos": "verb",
+    "Example": "Madina manages a large team of knitters.",
+    "ExampleUzb": "Madina katta to'quvchilar jamoasini boshqaradi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Twist",
+    "Uzb": "Buramoq",
+    "Transcription": "twɪst",
+    "Pos": "verb",
+    "Example": "You can twist the middle of the Sono to control the sounds.",
+    "ExampleUzb": "Ovozni sozlash uchun Sono o'rtasini burash kerak bo'ladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Designer",
+    "Uzb": "Dizayner",
+    "Transcription": "dɪ'zaɪnər",
+    "Pos": "noun",
+    "Example": "Alex is a British industrial designer.",
+    "ExampleUzb": "Aleks - britaniyalik sanoat dizayneri."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Memorize",
+    "Uzb": "Eslab qolmoq",
+    "Transcription": "'mɛməˌraɪz",
+    "Pos": "verb",
+    "Example": "How can people use their minds creatively if nothing is actually memorized and stored in there?",
+    "ExampleUzb": "Agar u yerda hech narsa eslab qolinmasa va saqlanmasa, odamlar o'z aqllarini qanday qilib yaratuvchanlik uchun ishlatishlari mumkin?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "User-friendly",
+    "Uzb": "Foydalanish uchun qulay",
+    "Transcription": "'juzər frɛndli",
+    "Pos": "adj",
+    "Example": "A quiet office could be more user-friendly than a fun one.",
+    "ExampleUzb": "Tinch ofis quvnoq ofisdan ko'ra foydalanuvchilar uchun qulayroq bo'lishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Striking",
+    "Uzb": "Hayratlanarli",
+    "Transcription": "'straɪkɪŋ",
+    "Pos": "adj",
+    "Example": "The view of the valley from the top of the mountain was striking.",
+    "ExampleUzb": "Tog' cho'qqisidan vodiy hayratlanarli manzara kasb etar edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Protect",
+    "Uzb": "Himoya qilmoq",
+    "Transcription": "prə'tɛkt",
+    "Pos": "verb",
+    "Example": "Suncream protects you from sunburn.",
+    "ExampleUzb": "Quyosh kremi sizni quyoshda kuyishdan himoya qiladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Phenomenon",
+    "Uzb": "Hodisa",
+    "Transcription": "fɪ'nɑməˌnɑn",
+    "Pos": "noun",
+    "Example": "Yarn-bombing has become a global phenomenon.",
+    "ExampleUzb": "Ko'chani to'qilgan mato bilan bezatish global hodisaga aylangan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Perk",
+    "Uzb": "Imtiyoz",
+    "Transcription": "pɜrk",
+    "Pos": "noun",
+    "Example": "Being a Google employee comes with some nice perks.",
+    "ExampleUzb": "Google kompaniyasi xodimi bo'lish ajoyib imtiyozlar beradi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Invention",
+    "Uzb": "Ixtiro",
+    "Transcription": "ɪn'vɛnʃən",
+    "Pos": "noun",
+    "Example": "Looking at the David beetle gave Linacre the idea for his invention.",
+    "ExampleUzb": "Namib qo'ng'iziga qarab, Devid o'z ixtirosi g'oyasini o'ylab topdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Place",
+    "Uzb": "Joylashtirmoq",
+    "Transcription": "pleɪs",
+    "Pos": "verb",
+    "Example": "Place the object carefully in the right position.",
+    "ExampleUzb": "Buyumni ehtiyotkorlik bilan to'g'ri joylashtiring."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Reduce",
+    "Uzb": "Kamaytirmoq",
+    "Transcription": "rɪ'dus",
+    "Pos": "verb",
+    "Example": "Too little light and too much light can both reduce productivity.",
+    "ExampleUzb": "Haddan ziyod ko'p yoki kam yorug'lik ham samaradorlikni kamaytirishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Loose",
+    "Uzb": "Keng",
+    "Transcription": "lus",
+    "Pos": "adj",
+    "Example": "The knitted covers are usually quite loose, so it's easy to fix them to the object.",
+    "ExampleUzb": "To'qilgan g'iloflar odatda ancha kengligi bois ularni biror narsaga taqish juda oson bo'ladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Dry-cleaning",
+    "Uzb": "Kimyoviy tozalash",
+    "Transcription": "draɪ 'klinɪŋ",
+    "Pos": "noun",
+    "Example": "At Google, employees can get their dry-cleaning done for free.",
+    "ExampleUzb": "Google da xodimlar kiyimlarini bepul kimyoviy tozalashga berishlari mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Rote learning",
+    "Uzb": "Ko'r-ko'rona yodlash",
+    "Transcription": "roʊt 'lɜrnɪŋ",
+    "Pos": "noun",
+    "Example": "Rote learning is often considered to be unnecessary and uncreative.",
+    "ExampleUzb": "Ko'r-ko'rona yodlab olish ko'pincha keraksiz va ijodiy bo'lmagan deb hisoblanadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Yarn-bombing",
+    "Uzb": "Ko'chani to'qilgan mato bilan bezatish",
+    "Transcription": "jɑrn 'bɑmɪŋ",
+    "Pos": "noun",
+    "Example": "Many local governments don't like yarn-bombing.",
+    "ExampleUzb": "Ko'pgina mahalliy hukumatlar ko'chani to'qilgan mato bilan bezatilishini yoqtirmaydilar."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Advice",
+    "Uzb": "Maslahat",
+    "Transcription": "æd'vaɪs",
+    "Pos": "noun",
+    "Example": "He ignored the doctor's advice that he ought to lose weight.",
+    "ExampleUzb": "U shifokorning ozish zarurligi borasidagi maslahatini e'tiborsiz qoldirdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Advise",
+    "Uzb": "Maslahat bermoq",
+    "Transcription": "æd'vaɪz",
+    "Pos": "verb",
+    "Example": "Shall I advise you or can you manage on your own?",
+    "ExampleUzb": "Sizga maslahat beraymi yoki o'zingiz hal qila olasizmi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Specially",
+    "Uzb": "Maxsus",
+    "Transcription": "'spɛʃʌli",
+    "Pos": "adv",
+    "Example": "Magda Sayek has specially designed a cover for a bus.",
+    "ExampleUzb": "Magda Sayek avtobus uchun maxsus yopqich ishlab chiqardi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Mindless",
+    "Uzb": "Ma'nosiz",
+    "Transcription": "'maɪndlɪs",
+    "Pos": "adj",
+    "Example": "Rote learning is seen as pointless and mindless.",
+    "ExampleUzb": "Tushunmasdan yodlab olish foydasiz va ma'nosiz deb hisoblanadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Nap",
+    "Uzb": "Mizg'ib olish",
+    "Transcription": "næp",
+    "Pos": "noun",
+    "Example": "Naps can be good for helping you remember things.",
+    "ExampleUzb": "Mizg'ib olish narsalarni eslashga yordam beradi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Engineer",
+    "Uzb": "Muhandis",
+    "Transcription": "ˌɛndʒə'nir",
+    "Pos": "noun",
+    "Example": "Canadian engineers invented something which tells you when you need to reapply your sunscreen.",
+    "ExampleUzb": "Kanadalik muhandislar quyoshdan himoya qiluvchi kremni qachon qayta surtish kerakligini aytadigan narsa ixtiro qilishdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Treat",
+    "Uzb": "Munosabatda bo'lmoq (Davolamoq)",
+    "Transcription": "trit",
+    "Pos": "verb",
+    "Example": "Doctors treated the patient for two months and he recovered.",
+    "ExampleUzb": "Shifokorlar bemorni ikki oy davomida davolashdi va u tuzalib ketdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Moisture",
+    "Uzb": "Namlik",
+    "Transcription": "'mɔɪstʃər",
+    "Pos": "noun",
+    "Example": "The Namib beetle survives in the desert by collecting small amounts of moisture.",
+    "ExampleUzb": "Namib qo'ng'izi cho'lda oz miqdorda namlik to'plash orqali omon qoladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Control",
+    "Uzb": "Nazorat qilmoq",
+    "Transcription": "kən'troʊl",
+    "Pos": "verb",
+    "Example": "Parents must seriously control their children's behaviour at this age.",
+    "ExampleUzb": "Ota-onalar bu yoshda bolalarining xatti-harakatlarini jiddiy nazorat qilishlari kerak."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Monitor",
+    "Uzb": "Nazorat qilmoq",
+    "Transcription": "'mɑnɪtər",
+    "Pos": "verb",
+    "Example": "The information is sent to a computer which monitors the outcome.",
+    "ExampleUzb": "Ma'lumotlar kompyuterga yuboriladi va u natijani nazorat qiladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Fault",
+    "Uzb": "Nosozlik",
+    "Transcription": "fɔlt",
+    "Pos": "noun",
+    "Example": "There was a fault in the invention which kept it from working properly.",
+    "ExampleUzb": "Ixtironing to'g'ri ishlashiga xalaqit beradigan nosozlik bor edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Conventional",
+    "Uzb": "Oddiy",
+    "Transcription": "kən'vɛnʃənəl",
+    "Pos": "adj",
+    "Example": "Google isn't a conventional company.",
+    "ExampleUzb": "Google oddiy kompaniya emas."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Recharge",
+    "Uzb": "Qayta quvvatlamoq",
+    "Transcription": "ri'tʃɑrdʒ",
+    "Pos": "verb",
+    "Example": "The drill takes about three hours to recharge.",
+    "ExampleUzb": "Burg'ini qayta quvvatlash uchun taxminan uch soat vaqt ketadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Impressive",
+    "Uzb": "Qoyilmaqom",
+    "Transcription": "ɪm'prɛsɪv",
+    "Pos": "adj",
+    "Example": "Some companies ensure that you will only focus on coming up with impressive ideas.",
+    "ExampleUzb": "Ba'zi kompaniyalar sizning e'tiboringiz faqat qoyilmaqom g'oyalar bilan band bo'lishiga kafolat beradi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Drought",
+    "Uzb": "Qurg'oqchilik",
+    "Transcription": "draʊt",
+    "Pos": "noun",
+    "Example": "Edward, inventor of the Airdrop, was inspired by Australia's worst drought in a century.",
+    "ExampleUzb": "The Airdrop ixtirochisi Edvard Avstraliyadagi so'nggi asrdagi eng yomon qurg'oqchilikdan ilhomlangan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Beetle",
+    "Uzb": "Qo'ng'iz",
+    "Transcription": "'bitəl",
+    "Pos": "noun",
+    "Example": "The scientists found a new species of beetle in Amazon rainforest they had never seen before.",
+    "ExampleUzb": "Olimlar Amazon tropik o'rmonidan ular avval umuman uchratmagan qo'ng'iz turini topishdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Efficient",
+    "Uzb": "Samarali",
+    "Transcription": "ɪ'fɪʃənt",
+    "Pos": "adj",
+    "Example": "When we're tired, our brain is less efficient.",
+    "ExampleUzb": "Toliqqanimizda miyamiz kam samarali bo'lib qoladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Shortlist",
+    "Uzb": "Saralab olmoq",
+    "Transcription": "'ʃɔːtlɪst",
+    "Pos": "verb",
+    "Example": "Twenty engineers and designers have been shortlisted for the James Dyson Award.",
+    "ExampleUzb": "Yigirmata muhandis va dizaynerlar Jeyms Dayson mukofoti uchun saralab olingan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Unimaginative",
+    "Uzb": "Sayoz tasavvurli",
+    "Transcription": "ʌnɪ'mæˌdʒɪnʌtɪv",
+    "Pos": "adj",
+    "Example": "Unimaginative people can't work at Google.",
+    "ExampleUzb": "Sayoz tasavvurli insonlar Google kompaniyasida ishlay olmaydi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Slide",
+    "Uzb": "Sirpanchiq",
+    "Transcription": "slaɪd",
+    "Pos": "noun",
+    "Example": "Some offices have ping-pong tables, swings and even slides.",
+    "ExampleUzb": "Ba'zi ofislarda tennis stollari, arg'imchoq va hattoki sirpanchiqlar mavjud."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Effect",
+    "Uzb": "Ta'sir",
+    "Transcription": "ɪ'fɛkt",
+    "Pos": "noun",
+    "Example": "Certain chemicals have been banned because of their damaging effect on the environment.",
+    "ExampleUzb": "Ba'zi kimyoviy moddalar atrof-muhitga zararli ta'siri tufayli ta'qiqlangan."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Affect",
+    "Uzb": "Ta'sir o'tkazmoq (Aziyat yetkazmoq)",
+    "Transcription": "ə'fɛkt",
+    "Pos": "verb",
+    "Example": "Farmers in certain parts of Australia are often affected by drought.",
+    "ExampleUzb": "Avstraliyaning ayrim hududlaridagi dehqonlar ko'pincha qurg'oqchilikdan aziyat chekishadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Ping-pong table",
+    "Uzb": "Tennis stoli",
+    "Transcription": "pɪŋ pɑŋ 'teɪbəl",
+    "Pos": "noun",
+    "Example": "Has your office got a ping-pong table?",
+    "ExampleUzb": "Ofisingizda tennis stoli bormi?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Health check",
+    "Uzb": "Tibbiy tekshiruv",
+    "Transcription": "hɛlθ tʃɛk",
+    "Pos": "noun",
+    "Example": "Another perk for Google employees is free health checks.",
+    "ExampleUzb": "Google xodimlari uchun yana bir imtiyoz - bu bepul tibbiy tekshiruv."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Fix",
+    "Uzb": "Tuzatmoq",
+    "Transcription": "fɪks",
+    "Pos": "verb",
+    "Example": "At Google, someone can fix your car for you.",
+    "ExampleUzb": "Google'da kimdir mashinangizni siz uchun tuzatishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Bump into",
+    "Uzb": "Uchrashib qolmoq",
+    "Transcription": "bəmp ɪn'tu",
+    "Pos": "phrase",
+    "Example": "Google thinks that if you bump into colleagues all the time, you'll share more ideas.",
+    "ExampleUzb": "Google fikricha, agar siz hamkasblar bilan doimo uchrashib qolsangiz, sizda o'rtoqlashish uchun ko'proq g'oyalar bo'ladi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Mistake",
+    "Uzb": "Xato",
+    "Transcription": "mɪ'steɪk",
+    "Pos": "noun",
+    "Example": "She made a mistake and the knitting had a big hole in it.",
+    "ExampleUzb": "U xato qildi va to'qilgan narsada katta teshik paydo bo'ldi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Innovative",
+    "Uzb": "Yangicha fikrli",
+    "Transcription": "'ɪnʌˌveɪtɪv",
+    "Pos": "adj",
+    "Example": "A lot of companies want their employees to be innovative and creative.",
+    "ExampleUzb": "Ko'pgina kompaniyalar o'z xodimlarining yangicha fikrli va yaratuvchan bo'lishini xohlashadi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Generate",
+    "Uzb": "Yaratmoq (Ishlab chiqarmoq)",
+    "Transcription": "'dʒɛnəˌreɪt",
+    "Pos": "verb",
+    "Example": "There are a lot of inventions which generate energy.",
+    "ExampleUzb": "Energiya ishlab chiqaradigan ko'plab ixtirolar mavjud."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Inventive",
+    "Uzb": "Yaratuvchan",
+    "Transcription": "ɪn'vɛntɪv",
+    "Pos": "adj",
+    "Example": "Studying the science deeply makes children very inventive.",
+    "ExampleUzb": "Tabiiy fanlarni chuqur o'rganish bolalarni ancha yaratuvchan bo'lishga undaydi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Inventiveness",
+    "Uzb": "Yaratuvchanlik",
+    "Transcription": "ɪn'vɛntɪvnɛs",
+    "Pos": "noun",
+    "Example": "How can inventiveness be encouraged?",
+    "ExampleUzb": "Qanday qilib yaratuvchanlikni qo'llab-quvvatlash mumkin?"
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Memorization",
+    "Uzb": "Yod olish",
+    "Transcription": "mɛməraɪ'zeɪʃn",
+    "Pos": "noun",
+    "Example": "Now that we have the internet, many people think that memorization is a waste of time.",
+    "ExampleUzb": "Hozirda internet borligi bois, ko'p odamlar yod olish vaqtni behuda sarflash deb hisoblaydi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Assist",
+    "Uzb": "Yordam bermoq",
+    "Transcription": "ə'sɪst",
+    "Pos": "verb",
+    "Example": "These measures can be designed to assist people with disabilities.",
+    "ExampleUzb": "Ushbu chora-tadbirlar nogironlarga yordam berish uchun mo'ljallanishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Lose",
+    "Uzb": "Yo'qotmoq",
+    "Transcription": "luz",
+    "Pos": "verb",
+    "Example": "We had nothing to lose and everything to gain.",
+    "ExampleUzb": "Bizda yo'qotadigan hech narsa yo'q edi va qo'lga kiritiladigan hamma narsa bor edi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Damaging",
+    "Uzb": "Zararli",
+    "Transcription": "'dæmɪdʒɪŋ",
+    "Pos": "adj",
+    "Example": "The internet may have a damaging effect on the youth culture.",
+    "ExampleUzb": "Internet yoshlar madaniyatiga zararli ta'sir ko'rsatishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Measure",
+    "Uzb": "O'lchamoq",
+    "Transcription": "'mɛʒər",
+    "Pos": "verb",
+    "Example": "This machine measures your heart rate.",
+    "ExampleUzb": "Ushbu qurilma yurak urish tezligini o'lchaydi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Original",
+    "Uzb": "O'zgacha",
+    "Transcription": "ə'rɪdʒənəl",
+    "Pos": "adj",
+    "Example": "The offices have an original design that most people really like.",
+    "ExampleUzb": "Ofislar ko'pchilikka yoqadigan o'zgacha dizaynga ega."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Odd",
+    "Uzb": "G'alati",
+    "Transcription": "ɑd",
+    "Pos": "adj",
+    "Example": "Even odd inventions can be very useful.",
+    "ExampleUzb": "Hatto g'alati ixtirolar ham juda foydali bo'lishi mumkin."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Weird",
+    "Uzb": "G'alati",
+    "Transcription": "wird",
+    "Pos": "adj",
+    "Example": "I can't get along with a new manager. His behavior is a bit weird.",
+    "ExampleUzb": "Men yangi ish boshqaruvchi bilan chiqisha olmayapman. Uning fe'l-atvori biroz g'alati."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Wind power",
+    "Uzb": "Shamol quvvati",
+    "Transcription": "wɪnd 'paʊər",
+    "Pos": "noun",
+    "Example": "There are lots of ways of using wind power to generate electricity.",
+    "ExampleUzb": "Elektr energiyasini ishlab chiqarish uchun shamol quvvatidan foydalanishning ko'plab usullari mavjud."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Lamp post",
+    "Uzb": "Chiroq ustuni",
+    "Transcription": "læmp poʊst",
+    "Pos": "noun",
+    "Example": "That lamp post that you never noticed before is suddenly multi-coloured.",
+    "ExampleUzb": "Siz ilgari hech qachon sezmagan o'sha chiroq ustuni birdan rang-barang bo'lib ketdi."
+  },
+  {
+    "Degre": "Upper-Intermediate",
+    "Unit": "Unit 4",
+    "Eng": "Design",
+    "Uzb": "Chizib bermoq",
+    "Transcription": "dɪ'zaɪn",
+    "Pos": "verb",
+    "Example": "Timur has designed a perfectly fitting cover for a city bus.",
+    "ExampleUzb": "Timur shahar avtobusi uchun juda mos keladigan g'ilofni chizib berdi."
   }
 ]
