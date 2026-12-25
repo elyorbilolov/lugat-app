@@ -541,7 +541,7 @@ header p {
         padding: 0;
     }
 
-    /* Ensure all 4 columns (Learned, Translation, Word, Transcription) fit cleanly on mobile */
+    /* Ensure all 4 columns (Star/Favorites, Translation, Word, Transcription) fit cleanly on mobile */
     #detailView .word-table {
         table-layout: auto;
         width: 100%;
@@ -555,8 +555,8 @@ header p {
 
     #detailView .word-table th:nth-child(1),
     #detailView .word-table td:nth-child(1) {
-        width: 26px;
-        padding: 7px 1px;
+        width: 40px;
+        padding: 4px 2px;
         text-align: center;
     }
 
@@ -598,16 +598,21 @@ header p {
     }
 
     .word-actions {
-        gap: 1px;
+        gap: 5px;
     }
 
     .icon-btn-small {
-        padding: 2px;
+        padding: 3px;
     }
 
     .icon-btn-small svg {
-        width: 13px;
-        height: 13px;
+        width: 14px;
+        height: 14px;
+    }
+
+    .col-favorite-btn svg {
+        width: 18px;
+        height: 18px;
     }
 
     .detail-header {
@@ -1723,21 +1728,33 @@ header p {
     }
 }
 
-/* Learned Word Styles */
-.learned-row {
-    opacity: 0.55;
-    background-color: rgba(0, 200, 83, 0.03) !important;
-}
-
-[data-theme="dark"] .learned-row {
-    background-color: rgba(0, 200, 83, 0.015) !important;
-}
-
-.learned-checkbox {
-    width: 18px;
-    height: 18px;
+/* Favorite Star Column Styles */
+.fav-col-cell {
+    text-align: center;
     cursor: pointer;
-    accent-color: #00c853;
+    vertical-align: middle;
+    user-select: none;
+    touch-action: manipulation;
+}
+
+.col-favorite-btn {
+    width: 36px;
+    height: 36px;
+    padding: 6px;
+    border-radius: 50%;
+}
+
+.col-favorite-btn:hover {
+    background: rgba(255, 152, 0, 0.14);
+    color: #ff9800;
+}
+
+.fav-row {
+    background-color: rgba(255, 152, 0, 0.045) !important;
+}
+
+[data-theme="dark"] .fav-row {
+    background-color: rgba(255, 152, 0, 0.07) !important;
 }
 
 /* Category Completed Card Styles */

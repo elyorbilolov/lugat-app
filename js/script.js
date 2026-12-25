@@ -697,7 +697,6 @@ function renderWords(words) {
     const tbody = document.getElementById('wordListBody');
     const hintBar = document.getElementById('exampleHintBar');
     const favorites = JSON.parse(localStorage.getItem('favorites') || '[]');
-    const learned = JSON.parse(localStorage.getItem('learnedWords') || '[]');
     const hasAnyExample = words.some(w => w.example);
 
     if (hintBar) {
@@ -706,16 +705,17 @@ function renderWords(words) {
     
     tbody.innerHTML = words.map((w, idx) => {
         const isFav = favorites.includes(w.word);
-        const isLearned = learned.includes(w.word);
         const escapedWord = w.word.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
         const posBadge = w.pos ? `<span class="pos-badge pos-${escapeHtml(w.pos)}">${escapeHtml(w.pos)}</span>` : '';
         const exampleBtn = w.example
             ? `<button class="icon-btn-small example-btn" onclick="event.stopPropagation(); openWordModal(${idx})" title="Namuna gap">📖</button>`
             : '';
         return `
-            <tr class="${isLearned ? 'learned-row' : ''} ${w.example ? 'has-example' : ''}" onclick="openWordModal(${idx})" ondblclick="openWordModal(${idx})">
-                <td style="text-align: center;" onclick="event.stopPropagation()">
-                    <input type="checkbox" class="learned-checkbox" ${isLearned ? 'checked' : ''} onclick="event.stopPropagation(); toggleLearned('${escapedWord}', this)">
+            <tr class="${isFav ? 'fav-row' : ''} ${w.example ? 'has-example' : ''}" onclick="openWordModal(${idx})" ondblclick="openWordModal(${idx})">
+                <td class="fav-col-cell" onclick="event.stopPropagation(); toggleFavorite('${escapedWord}', this.querySelector('.favorite-btn'))">
+                    <button type="button" class="icon-btn-small col-favorite-btn favorite-btn ${isFav ? 'active' : ''}" onclick="event.stopPropagation(); toggleFavorite('${escapedWord}', this)" title="Tanlanganlarga qo'shish">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="${isFav ? '#ff9800' : 'none'}" stroke="${isFav ? '#ff9800' : 'currentColor'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    </button>
                 </td>
                 <td><span class="translation">${escapeHtml(w.translation)}</span></td>
                 <td>
@@ -726,10 +726,7 @@ function renderWords(words) {
                         </div>
                         <div class="word-actions">
                             <button class="icon-btn-small" onclick="event.stopPropagation(); speakWord('${escapedWord}')" title="Pronounce">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
-                            </button>
-                            <button class="icon-btn-small favorite-btn ${isFav ? 'active' : ''}" onclick="event.stopPropagation(); toggleFavorite('${escapedWord}', this)" title="Add to Favorites">
-                                <svg width="14" height="14" viewBox="0 0 24 24" fill="${isFav ? 'var(--accent)' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
                             </button>
                             ${exampleBtn}
                         </div>
@@ -841,22 +838,15 @@ function toggleFavoriteInStorage(word) {
 
 function toggleFavorite(word, btn) {
     const isNowFav = toggleFavoriteInStorage(word);
+    if (!btn) return;
     btn.classList.toggle('active', isNowFav);
-    btn.querySelector('svg').setAttribute('fill', isNowFav ? 'var(--accent)' : 'none');
-}
-
-function toggleLearned(word, checkbox) {
-    let learned = JSON.parse(localStorage.getItem('learnedWords') || '[]');
-    const row = checkbox.closest('tr');
-    
-    if (learned.includes(word)) {
-        learned = learned.filter(w => w !== word);
-        if (row) row.classList.remove('learned-row');
-    } else {
-        learned.push(word);
-        if (row) row.classList.add('learned-row');
+    const svg = btn.querySelector('svg');
+    if (svg) {
+        svg.setAttribute('fill', isNowFav ? '#ff9800' : 'none');
+        svg.setAttribute('stroke', isNowFav ? '#ff9800' : 'currentColor');
     }
-    localStorage.setItem('learnedWords', JSON.stringify(learned));
+    const row = btn.closest('tr');
+    if (row) row.classList.toggle('fav-row', isNowFav);
 }
 
 function filterWords() {
