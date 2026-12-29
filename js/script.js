@@ -1,5 +1,6 @@
 let lugatData = null;
 let normalizedLugatData = {}; // Store data with normalized keys
+let unitGroupKeys = new Set(); // Track keys belonging to structured Units/Lessons
 let unitData = [];
 let currentDegree = null;
 let currentCategory = null;
@@ -145,14 +146,15 @@ function normalizeKey(key) {
     return key.toLowerCase().replace(/[^a-z0-9]/g, '');
 }
 
-function normalizeWord(w) {
+function normalizeWord(w, sourceKey = '') {
     return {
         word: w.word || w.en || '',
         translation: w.translation || w.uz || '',
         transcription: w.transcription || '',
         pos: w.pos || w.Pos || '',
         example: w.example || w.Example || '',
-        exampleUzb: w.exampleUzb || w.ExampleUzb || ''
+        exampleUzb: w.exampleUzb || w.ExampleUzb || '',
+        sourceKey: w.sourceKey || sourceKey
     };
 }
 
@@ -222,8 +224,8 @@ Promise.all([
     // Pre-normalize keys and words from lugat.json
     for (let key in lugat) {
         const normKey = normalizeKey(key);
-        normalizedLugatData[normKey] = lugat[key].map(normalizeWord);
-        lugat[key].forEach(w => allLugatWords.push(normalizeWord(w)));
+        normalizedLugatData[normKey] = lugat[key].map(w => normalizeWord(w, normKey));
+        lugat[key].forEach(w => allLugatWords.push(normalizeWord(w, normKey)));
     }
     
     // Combine units and lessons, mapping lesson degree names to avoid collision
@@ -238,6 +240,7 @@ Promise.all([
     unitData.forEach(item => {
         const groupKey = `${item.Degre} - ${item.Unit}`;
         const normGroupKey = normalizeKey(groupKey);
+        unitGroupKeys.add(normGroupKey);
         
         if (!normalizedLugatData[normGroupKey]) {
             normalizedLugatData[normGroupKey] = [];
@@ -249,7 +252,8 @@ Promise.all([
             transcription: item.Transcription ? `/${item.Transcription}/` : '',
             pos: item.Pos || '',
             example: item.Example || '',
-            exampleUzb: item.ExampleUzb || ''
+            exampleUzb: item.ExampleUzb || '',
+            sourceKey: normGroupKey
         };
         
         // Avoid duplicate word entries in the same unit/lesson
@@ -287,10 +291,102 @@ function getDegreeStyle(degree) {
     return { borderCol: '#9c27b0', hueValue: '90deg' };
 }
 
+function createFavoriteSnapshot(w) {
+    return {
+        word: w.word || '',
+        translation: w.translation || '',
+        transcription: w.transcription || '',
+        pos: w.pos || '',
+        example: w.example || '',
+        exampleUzb: w.exampleUzb || '',
+        sourceKey: w.sourceKey || ''
+    };
+}
+
+function getLegacyCandidateScore(w) {
+    let score = 0;
+    if (w.example) score += 100;
+    if (w.pos) score += 20;
+    if (w.sourceKey && unitGroupKeys.has(w.sourceKey)) {
+        score += 10;
+        if (w.sourceKey.startsWith('upperintermediate')) score += 3;
+        else if (w.sourceKey.startsWith('intermediate')) score += 2;
+        else if (w.sourceKey.startsWith('preintermediate')) score += 1;
+    }
+    return score;
+}
+
+function resolveFavoriteWord(fav) {
+    if (!fav) return null;
+    if (typeof fav === 'object') {
+        if (fav.sourceKey && normalizedLugatData[fav.sourceKey]) {
+            const exact = normalizedLugatData[fav.sourceKey].find(
+                w => w.word === fav.word && w.translation === fav.translation
+            );
+            if (exact) return exact;
+        }
+        for (const key in normalizedLugatData) {
+            const match = normalizedLugatData[key].find(
+                w => w.word === fav.word && w.translation === fav.translation
+            );
+            if (match) return match;
+        }
+        return normalizeWord(fav);
+    }
+
+    // Legacy string favorite from earlier versions: prefer rich unit entry over general topic lugat
+    let bestMatch = null;
+    let bestScore = -1;
+    for (const key in normalizedLugatData) {
+        for (const w of normalizedLugatData[key]) {
+            if (w.word === fav) {
+                const score = getLegacyCandidateScore(w);
+                if (score > bestScore) {
+                    bestScore = score;
+                    bestMatch = w;
+                }
+            }
+        }
+    }
+    return bestMatch;
+}
+
+function doesFavMatchWord(fav, w) {
+    if (!fav || !w) return false;
+    if (typeof fav === 'string') {
+        if (fav !== w.word) return false;
+        const resolved = resolveFavoriteWord(fav);
+        if (!resolved) return true;
+        return resolved.sourceKey === w.sourceKey && resolved.translation === w.translation;
+    }
+    if (fav.word !== w.word) return false;
+    if (fav.sourceKey && w.sourceKey) {
+        return fav.sourceKey === w.sourceKey && fav.translation === w.translation;
+    }
+    return fav.translation === w.translation;
+}
+
+function isFavoriteWord(w, favoritesList) {
+    const favorites = favoritesList || JSON.parse(localStorage.getItem('favorites') || '[]');
+    return favorites.some(fav => doesFavMatchWord(fav, w));
+}
+
+function getResolvedFavorites() {
+    const favorites = JSON.parse(localStorage.getItem('favorites') || '[]');
+    const resolvedList = [];
+    favorites.forEach(fav => {
+        const w = resolveFavoriteWord(fav);
+        if (w && !resolvedList.some(dw => dw.sourceKey === w.sourceKey && dw.word === w.word && dw.translation === w.translation)) {
+            resolvedList.push(w);
+        }
+    });
+    return resolvedList;
+}
+
 function initCards() {
     const grid = document.getElementById('categoryGrid');
     const cards = Array.from(grid.querySelectorAll('.card'));
-    const favorites = JSON.parse(localStorage.getItem('favorites') || '[]');
+    const resolvedFavs = getResolvedFavorites();
     
     // Remove existing Favorites card if it exists
     const existingFav = document.getElementById('favoritesCard');
@@ -338,7 +434,7 @@ function initCards() {
     });
 
     // Add Favorites card if there are favorites (always at the very top)
-    if (favorites.length > 0) {
+    if (resolvedFavs.length > 0) {
         const favCard = document.createElement('div');
         favCard.className = 'card';
         favCard.id = 'favoritesCard';
@@ -346,7 +442,7 @@ function initCards() {
         favCard.innerHTML = `
             <div class="card-content">
                 <h2 class="card-title">⭐ Favorites</h2>
-                <p class="card-subtitle">${favorites.length} words</p>
+                <p class="card-subtitle">${resolvedFavs.length} words</p>
                 <div class="progress-bar" style="display: block"><div class="progress" style="width: 100%;"></div></div>
             </div>
             <div class="card-illustration"><img src="assets/favorites.png" alt="Favorites" style="opacity: 0.5"></div>
@@ -552,20 +648,7 @@ function showCategory(category) {
     currentCategory = category;
     
     if (category === 'Favorites') {
-        const favorites = JSON.parse(localStorage.getItem('favorites') || '[]');
-        displayedWords = [];
-        
-        // Find favorite words in normalized data
-        for (let key in normalizedLugatData) {
-            normalizedLugatData[key].forEach(w => {
-                if (favorites.includes(w.word)) {
-                    // Check if already added to avoid duplicates from multiple categories
-                    if (!displayedWords.some(dw => dw.word === w.word)) {
-                        displayedWords.push(w);
-                    }
-                }
-            });
-        }
+        displayedWords = getResolvedFavorites();
         displayedWords.sort((a, b) => compareUzbek(a.translation || a.uz, b.translation || b.uz) || (a.word || '').localeCompare(b.word || '', 'en', { sensitivity: 'base' }));
     } else if (category === 'Full Dictionary') {
         displayedWords = allLugatWords;
@@ -704,7 +787,7 @@ function renderWords(words) {
     }
     
     tbody.innerHTML = words.map((w, idx) => {
-        const isFav = favorites.includes(w.word);
+        const isFav = isFavoriteWord(w, favorites);
         const escapedWord = w.word.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
         const posBadge = w.pos ? `<span class="pos-badge pos-${escapeHtml(w.pos)}">${escapeHtml(w.pos)}</span>` : '';
         const exampleBtn = w.example
@@ -712,8 +795,8 @@ function renderWords(words) {
             : '';
         return `
             <tr class="${isFav ? 'fav-row' : ''} ${w.example ? 'has-example' : ''}" onclick="openWordModal(${idx})" ondblclick="openWordModal(${idx})">
-                <td class="fav-col-cell" onclick="event.stopPropagation(); toggleFavorite('${escapedWord}', this.querySelector('.favorite-btn'))">
-                    <button type="button" class="icon-btn-small col-favorite-btn favorite-btn ${isFav ? 'active' : ''}" onclick="event.stopPropagation(); toggleFavorite('${escapedWord}', this)" title="Tanlanganlarga qo'shish">
+                <td class="fav-col-cell" onclick="event.stopPropagation(); toggleFavorite(${idx}, this.querySelector('.favorite-btn'))">
+                    <button type="button" class="icon-btn-small col-favorite-btn favorite-btn ${isFav ? 'active' : ''}" onclick="event.stopPropagation(); toggleFavorite(${idx}, this)" title="Tanlanganlarga qo'shish">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="${isFav ? '#ff9800' : 'none'}" stroke="${isFav ? '#ff9800' : 'currentColor'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
                     </button>
                 </td>
@@ -761,7 +844,7 @@ function openWordModal(idx) {
 
     const favorites = JSON.parse(localStorage.getItem('favorites') || '[]');
     const favBtn = document.getElementById('wdFavBtn');
-    favBtn.classList.toggle('active', favorites.includes(w.word));
+    favBtn.classList.toggle('active', isFavoriteWord(w, favorites));
 
     const exBox = document.getElementById('wdExampleSection');
     const noExBox = document.getElementById('wdNoExampleSection');
@@ -807,7 +890,7 @@ function speakCurrentModalExample() {
 function toggleCurrentModalFav() {
     const w = lastRenderedWords[currentModalWordIndex];
     if (!w) return;
-    const isNowFav = toggleFavoriteInStorage(w.word);
+    const isNowFav = toggleFavoriteInStorage(w);
     document.getElementById('wdFavBtn').classList.toggle('active', isNowFav);
     renderWords(lastRenderedWords);
 }
@@ -828,16 +911,24 @@ function speakWord(text) {
     window.speechSynthesis.speak(utterance);
 }
 
-function toggleFavoriteInStorage(word) {
+function toggleFavoriteInStorage(wordOrObj) {
+    if (!wordOrObj) return false;
+    const w = typeof wordOrObj === 'string' ? { word: wordOrObj, translation: '' } : wordOrObj;
     let favorites = JSON.parse(localStorage.getItem('favorites') || '[]');
-    const adding = !favorites.includes(word);
-    favorites = adding ? [...favorites, word] : favorites.filter(f => f !== word);
+    const alreadyFav = favorites.some(fav => doesFavMatchWord(fav, w));
+    if (alreadyFav) {
+        favorites = favorites.filter(fav => !doesFavMatchWord(fav, w));
+    } else {
+        favorites.push(createFavoriteSnapshot(w));
+    }
     localStorage.setItem('favorites', JSON.stringify(favorites));
-    return adding;
+    return !alreadyFav;
 }
 
-function toggleFavorite(word, btn) {
-    const isNowFav = toggleFavoriteInStorage(word);
+function toggleFavorite(idx, btn) {
+    const w = lastRenderedWords[idx];
+    if (!w) return;
+    const isNowFav = toggleFavoriteInStorage(w);
     if (!btn) return;
     btn.classList.toggle('active', isNowFav);
     const svg = btn.querySelector('svg');
